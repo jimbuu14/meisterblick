@@ -1,0 +1,11 @@
+.venv 
+
+/resources/*.pdf
+/resources/*.docx
+/resources/*.eml
+/resources/*.msg
+
+/embeddings/*.json
+/embeddings/*.md
+
+snippets

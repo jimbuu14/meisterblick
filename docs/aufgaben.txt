@@ -1,0 +1,42 @@
+kleinere nicht it affine firmen
+    handwerksunternehmen usw.
+
+unternehmenseigene infos
+    pojekt doku
+    email
+    kreditoren belege
+    usw.
+
+nicht chatgpt nicht, wegen datenschutz
+
+1 daten müssen in datalake(?) zur verfügung stehen
+2 llm muss darauf zugreifen und verarbeiten können
+
+1 -> einen datentopf/filesystem heterogene daten, homogen daten strukturiert (cloudsystem s3storage)
+    emails, files, belge (pdfs) reinladen
+    script, dass mandant aufsetzt
+    system, dass mails anhand von zugangsdaten ausliest
+    fileuploads/websites
+    pdf-extraktor
+
+2 -> largelanguagemodel
+    über chat frontend antworten zu datalake beantworten können.
+    modelserver, instanziert, rechnerressourcen, zugang zu 1
+    name: "meisterblick" 
+
+beschreibung der dateien als array in webdatenbank
+software muss verstehen, welche daten gewollt sind       
+
+docling libraries von python
+
+
+vector datenbank aufsetzen word dokumente einfügen
+
+docker run qdrant
+
+datei mit docling in vektor datenbank transfomieren/einfügen
+
+
+-----------------------------------------
+
+langchain.voctorstores checken!
