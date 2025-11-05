@@ -7,5 +7,5 @@
 
 /embeddings/*.json
 /embeddings/*.md
-
+.env
 snippets

@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  minio:
+    image: quay.io/minio/minio
+    container_name: minio
+    
+    environment:
+      MINIO_ROOT_USER: "jimbuu" 
+      MINIO_ROOT_PASSWORD: "EM:IwltdoM,jnoi"
+      
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - /absoluter/pfad/zu/minio/data:/data 
+      
+    command: server /data --console-address ":9001"
