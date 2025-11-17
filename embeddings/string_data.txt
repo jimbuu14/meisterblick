@@ -1,2 +1,1459 @@
-=?utf-8?B?w4RuZGVydW5nZW4gaW4gdW5zZXJlciBHZWLDvGhyZW7DvGJlcnNp?=
-	=?utf-8?B?Y2h0IGbDvHIgUHJpdmF0a3VuZCppbm5lbiDwn5Oj?=
+Delivered-To: cem.kuel1407@gmail.com
+Received: by 2002:a05:7108:7e8e:b0:50b:7746:c3be with SMTP id ce14csp792189gdb;
+        Thu, 13 Nov 2025 02:08:33 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IEFyIGWRZRbao9FJU4mOOI2FtMtZPInW/cSHmm/ITY5r6QW1lnVvfjoH2nUOjoeOlNzqDYi
+X-Received: by 2002:a05:600c:1c24:b0:477:67ca:cdbb with SMTP id 5b1f17b1804b1-477870b4636mr61743965e9.36.1763028512942;
+        Thu, 13 Nov 2025 02:08:32 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1763028512; cv=none;
+        d=google.com; s=arc-20240605;
+        b=e+21z1GDATl7EoVBM1MVY7W9JqSbGCXCPoao6Sb3otync690dQysKkRBED6PYGGmSP
+         ZdBcbXS5gfMpzDlMN1hFSdjrqCL5aGLjqYV9V8nSN8KWYGo/Acprj+z3SLeJmjxZqkiq
+         3JoDQOsXBLT4CxCsom3VOmd3WGOGhgTeVEXe9VjoSu/n90hcDYkALibwVf9SZ59JYjZE
+         gwUkG7xgVz9qObMUfKlglMIST+7YSHKnzXXV83tPgM6xPKG1VVdNFEjrNJOgc6I7vyyl
+         +9OXU946Bjf4CyfLDLDgD9NQI1+yl7poD9b/5WE3nowkITZMimmC3aFOPNg1LOeICfPC
+         Hrvw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:list-unsubscribe:list-unsubscribe-post:bounces-to
+         :mime-version:subject:message-id:to:from:date:dkim-signature
+         :dkim-signature;
+        bh=Cl8S9egaOSmZyYmH50rPMVT/+eHsb6R8j2Yf8rI38Jk=;
+        fh=QSHJCIrrF6LPZHBWaKtc7a7KPo0GPu6V3g7uxUJ4iq4=;
+        b=i4cBLGeco+Hyr5oOY1GPG2t+/JKlQHHY7wYZ+3tFrMMh5C5VNB9QpaE2/n5Uqmhn1O
+         zrW8Nqs4NmwD0Xu15Nt4p8Quga+c/wcUG8ctMBgQCKSs+ddJ7T1FmR32hqQaHW1Oc3gs
+         56g27U40Ns2/usv/nKbwlsL77khvsTb893aUcku+ILGDevaw+FGcpOlKTbVM8ixoaHmj
+         gTp3WpO61Fib7HggIEXNzDolEBPgSfBvGtCKKR3/K0ccsI2AlVirOrqAuHk7B1COupWM
+         1ZHjS08C4nquvQb7/zUyB8yRWYK6l6PO+bAnyRbWtujZWvVzcuXO2Fwsh5Jm6t9jMF2V
+         IEhw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@amazon.de header.s=pf45mlguzlm6rchr6eh24nhslq6ptrzx header.b=Fm9nYaSi;
+       dkim=pass header.i=@amazonses.com header.s=ihchhvubuqgjsxyuhssfvqohv7z3u4hn header.b=LfEQI93h;
+       spf=pass (google.com: domain of 20251113100831875969124a2e40a48ba873b226e0p0eu-c14paan0ps88n4@bounces.amazon.de designates 54.240.0.103 as permitted sender) smtp.mailfrom=20251113100831875969124a2e40a48ba873b226e0p0eu-C14PAAN0PS88N4@bounces.amazon.de;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=amazon.de
+Return-Path: <20251113100831875969124a2e40a48ba873b226e0p0eu-C14PAAN0PS88N4@bounces.amazon.de>
+Received: from a0-103.smtp-out.eu-west-1.amazonses.com (a0-103.smtp-out.eu-west-1.amazonses.com. [54.240.0.103])
+        by mx.google.com with ESMTPS id ffacd0b85a97d-42b53e7ac42si956675f8f.92.2025.11.13.02.08.32
+        for <cem.kuel1407@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Thu, 13 Nov 2025 02:08:32 -0800 (PST)
+Received-SPF: pass (google.com: domain of 20251113100831875969124a2e40a48ba873b226e0p0eu-c14paan0ps88n4@bounces.amazon.de designates 54.240.0.103 as permitted sender) client-ip=54.240.0.103;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@amazon.de header.s=pf45mlguzlm6rchr6eh24nhslq6ptrzx header.b=Fm9nYaSi;
+       dkim=pass header.i=@amazonses.com header.s=ihchhvubuqgjsxyuhssfvqohv7z3u4hn header.b=LfEQI93h;
+       spf=pass (google.com: domain of 20251113100831875969124a2e40a48ba873b226e0p0eu-c14paan0ps88n4@bounces.amazon.de designates 54.240.0.103 as permitted sender) smtp.mailfrom=20251113100831875969124a2e40a48ba873b226e0p0eu-C14PAAN0PS88N4@bounces.amazon.de;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=amazon.de
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=pf45mlguzlm6rchr6eh24nhslq6ptrzx; d=amazon.de; t=1763028512;
+	h=Date:From:To:Message-ID:Subject:MIME-Version:Content-Type:List-Unsubscribe-Post:List-Unsubscribe;
+	bh=JAyv4hBRJPjqkl5PPWEw1kNzYzvRSFP3qCd0qiKkZ74=;
+	b=Fm9nYaSiex0VPj+TQylS1/c3taOlcxXAvGGzLPx+MkXLDvgRMGzLNJ7UKZwnqG9y
+	5TaLYlyuZxC070xHMxKsa1o9zwhm4SqH2voaR/RjYIKABCRz8sY44n6YfuTykPZgYMJ
+	MLBpKwhXfEZQt+Ala1lxNcFdQrZgPeBk1qH1ITF4=
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=ihchhvubuqgjsxyuhssfvqohv7z3u4hn; d=amazonses.com; t=1763028512;
+	h=Date:From:To:Message-ID:Subject:MIME-Version:Content-Type:List-Unsubscribe-Post:List-Unsubscribe:Feedback-ID;
+	bh=JAyv4hBRJPjqkl5PPWEw1kNzYzvRSFP3qCd0qiKkZ74=;
+	b=LfEQI93hYyCq2NWvJ3Vl/PbO89xCOrFnUOJckO5JgXvMkA4FrDF97I6tndTH00oD
+	pXOqHmWd/798hT/I2/Mvk3q+nm5D+CRid1F6TgwuqdxQGSEZKUGqZOEP5BXiptPLnlP
+	hsDYQ4aOURC8xFGVOfDZKMgXmO0M2AX+u1FnzZ0E=
+Date: Thu, 13 Nov 2025 10:08:32 +0000
+From: "Amazon.de" <promotion5@amazon.de>
+To: cem.kuel1407@gmail.com
+Message-ID: <0102019a7cb02eba-b176a758-8184-4a7e-b77c-b061622e3d32-000000@eu-west-1.amazonses.com>
+Subject: =?UTF-8?B?U3RhcnRlIGZyw7xoIGluIGRpZSBCbGFjayBGcmlkYXkgV29jaGU=?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+	boundary="----=_Part_208322_1411105874.1763028512417"
+X-AMAZON-MAIL-RELAY-TYPE: notification
+Bounces-to: 20251113100831875969124a2e40a48ba873b226e0p0eu-C14PAAN0PS88N4@bounces.amazon.de
+X-AMAZON-METADATA: CA=C14PAAN0PS88N4-CU=A2XHIK81169KKW
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+List-Unsubscribe: <https://www.amazon.de/gp/r.html?C=2I76WMTZBW2IS&K=1R5Y1FQTC33SP&M=urn:rtn:msg:20251113100831875969124a2e40a48ba873b226e0p0eu&R=1NYWCL4UWZQAT&T=X&U=https%3A%2F%2Fwww.amazon.de%2Fgp%2Fgss%2Fo%2F1wFPzlfclzCZ8aMVKhfmHTy97IWJ-1PaOKELh7DsVlkoAlmBqHuv3qf1IbySRW8-Q%3Fref_%3DLF1002LNK_LF99&H=OKTZZYSD01JGBI6MDQIWSI5NQNIA>
+X-Original-MessageID: <urn.rtn.msg.20251113100831875969124a2e40a48ba873b226e0p0eu@1763028512419.>
+Feedback-ID: 1440959621::1.eu-west-1.kjoQSiqb8G+7lWWiDVsxjM2m0ynYd4I6yEFlfoox6aY=:AmazonSES
+X-SES-Outgoing: 2025.11.13-54.240.0.103
+
+------=_Part_208322_1411105874.1763028512417
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+
+ =20
+Eine Liste erstellen
+
+https://www.amazon.de/hz/wishlist/intro
+
+Alltagsartikel
+
+https://www.amazon.de/blackfriday
+Jetzt Angebote f=C3=BCr Alltagsprodukte sichern https://www.amazon.de/black=
+friday
+
+
+Angebote auf Produkte des t=C3=A4glichen Bedarfs
+
+Pampers Harmonie Aqua Feuchtt=C3=BCcher 24 Packungen mit jeweils 48 Feuchtt=
+=C3=BCchern, 1152 Feuchtt=C3=BCcher, die helfen, den nat=C3=BCrlichen pH-We=
+rt der Haut wiederherzustellen, leichte Lotion mit 99 Prozent Wasser
+=20
+
+
+Fr=C3=BCher Black Friday -20=C2=A0% 26,00=C2=A0=E2=82=AC UVP: 32,50=C2=A0=
+=E2=82=AC
+           =20
+https://www.amazon.de/gp/product/B0BLW493ZC/?ref_=3D2p_0_lm
+
+Philips OneBlade Original Klingen - 5x Original-Ersatzklingen, Trimmen und =
+Rasieren im Gesicht und am K=C3=B6rper, QP250/50
+=20
+
+
+Fr=C3=BCher Black Friday -36=C2=A0% 34,99=C2=A0=E2=82=AC UVP: 54,99=C2=A0=
+=E2=82=AC
+           =20
+https://www.amazon.de/gp/product/B0BS747TYL/?ref_=3D2p_1_lm
+
+Lindt LINDOR Schokoladen Kugeln Vollmilch | ca. 80 Milch-Schokolade mit zar=
+tschmelzender F=C3=BCllung | Gro=C3=9Fpackung, Pralinen-Geschenk, 1kg
+=20
+
+
+Fr=C3=BCher Black Friday -33=C2=A0% 28,99=C2=A0=E2=82=AC UVP: 42,99=C2=A0=
+=E2=82=AC
+           =20
+https://www.amazon.de/gp/product/B09FKFQP8T/?ref_=3D2p_2_lm
+
+DURACELL Plus AA-Batterien (24er-Pack) =E2=80=93 Alkaline-Batterien 1,5 V
+=20
+
+
+Fr=C3=BCher Black Friday -31=C2=A0% 17,99=C2=A0=E2=82=AC UVP: 25,99=C2=A0=
+=E2=82=AC
+           =20
+https://www.amazon.de/gp/product/B093C9B1HK/?ref_=3D2p_3_lm
+
+       =20
+   =20
+
+
+
+
+Hol dir Angebote f=C3=BCr Alltagsprodukte
+
+
+Drogerie
+https://www.amazon.de/events/blackfriday?discounts-widget=3D%2522%257B%255C=
+%2522state%255C%2522%253A%257B%255C%2522refinementFilters%255C%2522%253A%25=
+7B%257D%257D%252C%255C%2522version%255C%2522%253A1%257D%2522&bubble-id=3Dde=
+als-collection-health-and-personal-care#dealsGridLinkAnchor
+Kosmetik
+https://www.amazon.de/events/blackfriday?discounts-widget=3D%2522%257B%255C=
+%2522state%255C%2522%253A%257B%255C%2522refinementFilters%255C%2522%253A%25=
+7B%257D%257D%252C%255C%2522version%255C%2522%253A1%257D%2522&bubble-id=3Dde=
+als-collection-beauty#dealsGridLinkAnchor
+Tierbedarf
+https://www.amazon.de/events/blackfriday?discounts-widget=3D%2522%257B%255C=
+%2522state%255C%2522%253A%257B%255C%2522refinementFilters%255C%2522%253A%25=
+7B%257D%257D%252C%255C%2522version%255C%2522%253A1%257D%2522&bubble-id=3Dde=
+als-collection-pet-products#dealsGridLinkAnchor
+K=C3=BCche & Haushalt
+https://www.amazon.de/events/blackfriday?discounts-widget=3D%2522%257B%255C=
+%2522state%255C%2522%253A%257B%255C%2522refinementFilters%255C%2522%253A%25=
+7B%257D%257D%252C%255C%2522version%255C%2522%253A1%257D%2522&bubble-id=3Dde=
+als-collection-home-and-kitchen#dealsGridLinkAnchor
+Mehr erfahren https://www.amazon.de/blackfriday
+
+Kaufe 2 und spare 40% bei Amazon Haul
+
+Mehr entdecken
+
+https://www.amazon.de/haul/store?ref_=3Dhul_ea_m_de_b_1125bfw_corp
+
+Kaufe 2 und spare 40% bei Amazon Haul
+
+https://m.media-amazon.com/images/G/03/EU_Stores/Haul/2025/November/BFW25_C=
+ampaign/EU5/DE/BannerA1_Haul_840x420_v2.png
+
+Es gibt noch viel mehr...
+
+
+Angebote von Amazon Marken
+https://www.amazon.de/b?node=3D28972053031
+Erhalte Angebote und Bestellinfos auf WhatsApp
+https://www.amazon.de/b/?node=3D211810750031
+Mode-Angebote
+https://www.amazon.de/b?node=3D22914177031
+Aktualisiere deine Einstellungen https://www.amazon.de/gp/cpc/homepage?ref_=
+=3Dpe_ob_ftr_comm_prfs
+Abmelden https://www.amazon.de/gp/gss/o/1wFPzlfclzCZ8aMVKhfmHTy97IWJ-1PaOKE=
+Lh7DsVlkoAlmBqHuv3qf1IbySRW8-Q
+Amazon.de ist ein Handelsname f=C3=BCr Amazon EU Sarl, f=C3=BCr Amazon Euro=
+pe Core Sarl und f=C3=BCr Amazon Media EU Sarl, die alle ihren eingetragene=
+n Sitz unter 38 avenue John F. Kennedy, L-1855 Luxemburg haben und f=C3=BCr=
+ die Amazon Digital Germany GmbH, mit eingetragenem Sitz in der Domagkstr. =
+28, 80807 M=C3=BCnchen, Deutschland. =C2=A92025 Amazon.com, Inc. oder verbu=
+ndene Unternehmen. Amazon sowie alle zugeh=C3=B6rigen Marken sind Marken de=
+r Amazon.com, Inc. oder deren verbundenen Unternehmen. Es k=C3=B6nnen Versa=
+ndkosten anfallen. F=C3=BCr Ihren Kauf gilt der Preis und die Verf=C3=BCgba=
+rkeit, die zum Zeitpunkt des Kaufs auf amazon.de angezeigt werden.
+
+*Unter www.amazon.de/amazonprime kannst Du =C3=BCberpr=C3=BCfen, ob Du f=C3=
+=BCr den kostenlosen Prime-Gratiszeitraum berechtigt bist. Mit deiner Anmel=
+dung best=C3=A4tigst Du, dass Du die Allgemeinen Gesch=C3=A4ftsbedingungen =
+von Amazon Prime gelesen hast und ihnen zustimmst, und erm=C3=A4chtigst uns=
+, deine Kreditkarte oder eine andere verf=C3=BCgbare Kreditkarte nach Ablau=
+f deines 30-t=C3=A4gigen kostenlosen Gratiszeitraumes zu belasten.
+
+Datenschutzerkl=C3=A4rung https://www.amazon.de/gp/help/customer/display.ht=
+ml?nodeId=3D201909010
+Amazon.de
+------=_Part_208322_1411105874.1763028512417
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html><html lang=3D"de" dir=3D"auto" xmlns=3D"http://www.w3.org/19=
+99/xhtml" xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-=
+microsoft-com:office:office"><head><title></title><!--[if !mso]><!--><meta =
+http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"><!--<![endif]--><meta =
+http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8"><meta na=
+me=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"><style t=
+ype=3D"text/css">#outlook a{padding:0}body{margin:0;padding:0;-webkit-text-=
+size-adjust:100%;-ms-text-size-adjust:100%}table,td{border-collapse:collaps=
+e;mso-table-lspace:0pt;mso-table-rspace:0pt}img{border:0;height:auto;line-h=
+eight:100%;outline:0;text-decoration:none;-ms-interpolation-mode:bicubic}p{=
+display:block;margin:13px 0}</style><!--[if mso]>
+    <noscript>
+    <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    </xml>
+    </noscript>
+    <![endif]--><!--[if lte mso 11]>
+    <style type=3D"text/css">.mj-outlook-group-fix{width:100%!important}</s=
+tyle>
+    <![endif]--><style type=3D"text/css">@media only screen and (min-width:=
+600px){.mj-column-per-100{width:100%!important;max-width:100%}.mj-column-pe=
+r-60{width:60%!important;max-width:60%}.mj-column-px-NaN{width:NaNNaN%!impo=
+rtant;max-width:NaNNaN%}.mj-column-per-40{width:40%!important;max-width:40%=
+}.mj-column-per-50{width:50%!important;max-width:50%}.mj-column-per-32{widt=
+h:32%!important;max-width:32%}.mj-column-per-2{width:2%!important;max-width=
+:2%}}</style><style media=3D"screen and (min-width:600px)">.moz-text-html .=
+mj-column-per-100 { width:100% !important; max-width: 100%; }
+.moz-text-html .mj-column-per-60 { width:60% !important; max-width: 60%; }
+.moz-text-html .mj-column-px-NaN { width:NaNNaN% !important; max-width: NaN=
+NaN%; }
+.moz-text-html .mj-column-per-40 { width:40% !important; max-width: 40%; }
+.moz-text-html .mj-column-per-50 { width:50% !important; max-width: 50%; }
+.moz-text-html .mj-column-per-32 { width:32% !important; max-width: 32%; }
+.moz-text-html .mj-column-per-2 { width:2% !important; max-width: 2%; }</st=
+yle><style type=3D"text/css">@media (prefers-color-scheme:dark){.rio-text-1=
+41{color:#fff}}@media (prefers-color-scheme:dark){.rio-text-142{color:#fff}=
+}@media (prefers-color-scheme:dark){.rio-text-143{color:#fff}}@media (prefe=
+rs-color-scheme:dark){.rio-text-144{color:#fff}}@media (prefers-color-schem=
+e:dark){.rio-header-29,.rio-header-29 *{color:#fff!important}}@media (prefe=
+rs-color-scheme:dark){.rio-text-145{color:#fff}}@media (prefers-color-schem=
+e:dark){.rio-header-30,.rio-header-30 *{color:#fff!important}}@media (prefe=
+rs-color-scheme:dark){.rio-text-146{color:#fff}}@media (prefers-color-schem=
+e:dark){.rio-text-147{color:#fff}}@media (prefers-color-scheme:dark){.rio-t=
+ext-148{color:#fff}}@media (prefers-color-scheme:dark){.rio-text-149{color:=
+#fff}}@media (prefers-color-scheme:dark){.rio-text-150{color:#fff}}@media (=
+prefers-color-scheme:dark){.rio-text-151{color:#fff}}@media (prefers-color-=
+scheme:dark){.rio-header-31,.rio-header-31 *{color:#fff!important}}@media (=
+prefers-color-scheme:dark){.rio-text-152{color:#fff}}@media (prefers-color-=
+scheme:dark){.rio-text-153{color:#fff}}@media (prefers-color-scheme:dark){.=
+rio-text-154{color:#fff}}@media (prefers-color-scheme:dark){.rio-text-155{c=
+olor:#fff}}@media (prefers-color-scheme:dark){.rio-text-156{color:#fff}}@me=
+dia (prefers-color-scheme:dark){.rio-header-32,.rio-header-32 *{color:#fff!=
+important}}@media (prefers-color-scheme:dark){.rio-text-157{color:#fff}}@me=
+dia (prefers-color-scheme:dark){.rio-text-158{color:#fff}}@media (prefers-c=
+olor-scheme:dark){.rio-text-159{color:#fff}}@media (prefers-color-scheme:da=
+rk){.rio-text-160{color:#fff}}@media (prefers-color-scheme:dark){.rio-card,=
+.rio-card-text,.rio-card-text>table,.rio-card>table{background-color:#181a1=
+a!important}}[data-ogsc] .rio-card,[data-ogsc] .rio-card-text,[data-ogsc] .=
+rio-card-text>table,[data-ogsc] .rio-card>table{background-color:#181a1a!im=
+portant}.rio-card-text p+p{margin-top:1.2em}@media only screen and (max-wid=
+th:599px){table.mj-full-width-mobile{width:100%!important}td.mj-full-width-=
+mobile{width:auto!important}}@media (prefers-color-scheme:dark){.asin-conta=
+iner{background:#252626!important}}[data-ogsc] .asin-container{background:#=
+252626!important}.rio-asin-container-image img{mix-blend-mode:multiply;obje=
+ct-fit:contain}@media (prefers-color-scheme:dark){.rio-asin-container-image=
+ img{mix-blend-mode:initial!important}}u+.body .rio-asin-container-image im=
+g{mix-blend-mode:initial!important}@media only screen and (min-width:600px)=
+{u+.body .rio-asin-container-image img{mix-blend-mode:multiply!important}}[=
+data-ogsc] .rio-asin-container-image img{mix-blend-mode:initial!important}.=
+rio-text strong{color:#067d62}.rio-text img{width:100%;height:auto}@media (=
+prefers-color-scheme:dark){.rio-text *{color:#fff!important}.rio-text a,.ri=
+o-text a>*{color:#6ed6e6!important}.rio-text strong{color:#13bd96!important=
+}}[data-ogsc] .rio-text *{color:#fff!important}[data-ogsc] .rio-text a,[dat=
+a-ogsc] .rio-text a>*{color:#6ed6e6!important}[data-ogsc] .rio-text strong{=
+color:#13bd96!important}.priceBadge{color:#cc0c39}@media (prefers-color-sch=
+eme:dark){.priceBadge,.productHvePrimeDayPrice{color:#fff!important}}[data-=
+ogsc] .priceBadge,[data-ogsc] .productHvePrimeDayPrice{color:#fff!important=
+}@media (prefers-color-scheme:dark){.productHveDiscount{color:#ff8c8c!impor=
+tant}.productHvePrice{color:#fff!important}}[data-ogsc] .productHveDiscount=
+{color:#ff8c8c!important}[data-ogsc] .productHvePrice{color:#fff!important}=
+.rio-header strong{color:#067d62}@media (prefers-color-scheme:dark){.rio-he=
+ader a{color:#6ed6e6!important}.rio-header strong{color:#13bd96!important}}=
+[data-ogsc] .rio-header,[data-ogsc] .rio-header *{color:#fff!important}[dat=
+a-ogsc] .rio-header a{color:#6ed6e6!important}[data-ogsc] .rio-header stron=
+g{color:#13bd96!important}@media (prefers-color-scheme:dark){.pill-btn td,.=
+pill-btn td a{background-color:#252626!important}}@media (prefers-color-sch=
+eme:dark){.anchorText a{color:#fff!important;text-decoration:underline #FFF=
+FFF!important}}[data-ogsc] .anchorText a{color:#fff!important;text-decorati=
+on:underline #FFFFFF!important}@media (prefers-color-scheme:dark){.anchorTe=
+xt a{color:#fff!important;text-decoration:underline #FFFFFF!important}}[dat=
+a-ogsc] .anchorText a{color:#fff!important;text-decoration:underline #FFFFF=
+F!important}.footer-card li,.footer-card p{color:#494d4d}.footer-card p{mar=
+gin-top:20px}.footer-card a{color:#007185!important;text-decoration:none!im=
+portant}@media (prefers-color-scheme:dark){.footer-card{background-color:#3=
+03333!important}.footer-card a{color:#6ed6e6!important}.footer-card li,.foo=
+ter-card p,.footer-text{color:#c8cccc!important}.lightFooterImg{display:non=
+e!important}.darkFooterImg{display:block!important}}[data-ogsb] .footer-car=
+d{background-color:#303333!important}[data-ogsc] .footer-card a{color:#6ed6=
+e6!important}[data-ogsc] .footer-card li,[data-ogsc] .footer-card p,[data-o=
+gsc] .footer-text{color:#c8cccc!important}[data-ogsc] .lightFooterImg{displ=
+ay:none!important}[data-ogsc] .darkFooterImg{display:block!important}</styl=
+e><style type=3D"text/css">@font-face{font-family:Ember;font-weight:700;src=
+:local("Ember"),url(https://m.media-amazon.com/images/G/01/outbound/AmazonE=
+mber_Bd._CB1515450239_.WOFF) format("woff");mso-generic-font-family:swiss;m=
+so-font-alt:"Arial"}@font-face{font-family:Ember;font-weight:600;src:local(=
+"Ember"),url(https://m.media-amazon.com/images/G/01/outbound/AmazonEmber_Bd=
+._CB1515450239_.WOFF) format("woff");mso-generic-font-family:swiss;mso-font=
+-alt:"Arial"}@font-face{font-family:Ember;font-weight:500;src:local("Ember"=
+),url(https://m.media-amazon.com/images/G/01/outbound/AmazonEmber_Md._CB151=
+5450239_.WOFF) format("woff");mso-generic-font-family:swiss;mso-font-alt:"A=
+rial"}@font-face{font-family:Ember;font-weight:400;font-style:normal;src:lo=
+cal("Ember"),url(https://m.media-amazon.com/images/G/01/outbound/AmazonEmbe=
+r_Rg._CB1515450239_.WOFF) format("woff");mso-generic-font-family:swiss;mso-=
+font-alt:"Arial"}@font-face{font-family:Ember;font-weight:200;src:local("Em=
+ber"),url(https://m.media-amazon.com/images/G/01/outbound/AmazonEmber_Lt._C=
+B1515450239_.WOFF) format("woff");mso-generic-font-family:swiss;mso-font-al=
+t:"Arial"}@font-face{font-family:"Amazon Ember";font-weight:700;src:local("=
+Amazon Ember"),url(https://m.media-amazon.com/images/G/01/outbound/AmazonEm=
+ber_Bd._CB1515450239_.WOFF) format("woff");mso-generic-font-family:swiss;ms=
+o-font-alt:"Arial"}@font-face{font-family:"Amazon Ember";font-weight:600;sr=
+c:local("Amazon Ember"),url(https://m.media-amazon.com/images/G/01/outbound=
+/AmazonEmber_Bd._CB1515450239_.WOFF) format("woff");mso-generic-font-family=
+:swiss;mso-font-alt:"Arial"}@font-face{font-family:"Amazon Ember";font-weig=
+ht:500;src:local("Amazon Ember"),url(https://m.media-amazon.com/images/G/01=
+/outbound/AmazonEmber_Md._CB1515450239_.WOFF) format("woff");mso-generic-fo=
+nt-family:swiss;mso-font-alt:"Arial"}@font-face{font-family:"Amazon Ember";=
+font-style:normal;font-weight:400;src:local("Amazon Ember"),url(https://m.m=
+edia-amazon.com/images/G/01/outbound/AmazonEmber_Rg._CB1515450239_.WOFF) fo=
+rmat("woff");mso-generic-font-family:swiss;mso-font-alt:"Arial"}@font-face{=
+font-family:"Amazon Ember";font-weight:200;src:local("Amazon Ember"),url(ht=
+tps://m.media-amazon.com/images/G/01/outbound/AmazonEmber_Lt._CB1515450239_=
+.WOFF) format("woff");mso-generic-font-family:swiss;mso-font-alt:"Arial"}*{=
+font-family:Ember,'Amazon Ember',Arial,sans-serif;border-spacing:0;margin:0=
+;padding:0}[data-ogsc] :root{--body-bg:#181A1A;--body-color:#ffffff}.rootCo=
+ntent{background:#fff!important}.fonts,.sans,h1,h2,h3,h4,h5,li,p,table,td,t=
+h{color:#0f1111}a{color:#007185;text-decoration:none}@media screen and (max=
+-width:599px){.mobile-only{display:initial!important}.desktop-only{display:=
+none!important;mso-hide:all!important}}@media screen and (min-width:600px){=
+.mobile-only{display:none!important;mso-hide:all!important}}@media (prefers=
+-color-scheme:light){:root{--body-bg:#ffffff;--body-color:#000000}}@media (=
+prefers-color-scheme:dark){:root{--body-bg:#181A1A;--body-color:#ffffff}bod=
+y{background-color:#181a1a!important}.fonts,.sans,h1,h2,h3,h4,h5,li,p,table=
+,td,th{color:#fff}a{color:#6ed6e6}.rootContent,.rootContent>table{backgroun=
+d:#181a1a!important}}[data-ogsc] .fonts,[data-ogsc] .sans,[data-ogsc] h1,[d=
+ata-ogsc] h2,[data-ogsc] h3,[data-ogsc] h4,[data-ogsc] h5,[data-ogsc] li,[d=
+ata-ogsc] p{color:#fff}[data-ogsc] a{color:#6ed6e6}[data-ogsc] .rootContent=
+,[data-ogsc] .rootContent>table{background:#181a1a!important}body{backgroun=
+d-color:var(--body-bg)!important;color:var(--body-color)!important;margin:0=
+!important;padding:0}body>img{position:absolute}table{border-spacing:0}h3,h=
+4,h5,p,table th{font-weight:400;margin:0;padding:0}td{padding:0}img{border:=
+0}a,span,td{word-break:break-word!important}ol,ul{margin-left:32px!importan=
+t}.button{background-color:#ffd814;color:#0f1111!important;border-radius:24=
+px;padding:1px 16px;display:inline-block;box-shadow:1px 2px 4px rgba(153,15=
+3,153,.2);font-size:13px;line-height:29px;white-space:nowrap;text-decoratio=
+n:none;margin-top:4px}.box-shadow a{box-shadow:1px 2px 4px rgba(153,153,153=
+,.2)}a,body,table,td{-ms-text-size-adjust:100%;-webkit-text-size-adjust:100=
+%}.appleBody a,.appleFooter a{color:#007185!important;text-decoration:none}=
+a[x-apple-data-detectors]{color:#007185!important;font-family:inherit!impor=
+tant;font-size:inherit!important;font-weight:inherit!important;line-height:=
+inherit!important}u+#body a{color:#007185!important;font-family:inherit!imp=
+ortant;font-size:inherit!important;font-weight:inherit!important;line-heigh=
+t:inherit!important}#MessageViewBody a{color:#007185!important;font-family:=
+inherit!important;font-size:inherit!important;font-weight:inherit!important=
+;line-height:inherit!important}</style><meta content=3D"text/html; charset=
+=3DUTF-8" http-equiv=3D"Content-Type"><meta content=3D"telephone=3Dno" name=
+=3D"format-detection"><meta content=3D"width=3Ddevice-width,initial-scale=
+=3D1;user-scalable=3Dno;" name=3D"viewport"><meta content=3D"IE=3D9; IE=3D8=
+; IE=3D7; IE=3DEDGE" http-equiv=3D"X-UA-Compatible"><meta name=3D"x-apple-d=
+isable-message-reformatting"><meta content=3D"light dark" name=3D"color-sch=
+eme"><meta content=3D"light dark" name=3D"supported-color-schemes"><!--
+             =20
+             =20
+             =20
+              --><style type=3D"text/css">.productListPrice{color:#565959}.=
+productDiscount{color:#cc0c39}.productPrice{color:#0f1111}@media (prefers-c=
+olor-scheme:dark){.productListPrice{color:#fff!important}.productDiscount{c=
+olor:#ff8c8c!important}.productPrice{color:#fff!important}}[data-ogsc] .pro=
+ductListPrice{color:#fff!important}[data-ogsc] .productDiscount{color:#ff8c=
+8c!important}[data-ogsc] .productPrice{color:#fff!important}</style><style =
+type=3D"text/css">.dealBadge{background-color:#cc0c39;color:#fff}.dealText{=
+color:#cc0c39}@media (prefers-color-scheme:dark){.dealBadge{background-colo=
+r:#ff8c8c!important;color:#000!important}.dealText{color:#ff8c8c!important}=
+}[data-ogsc] .dealBadge{background-color:#ff8c8c!important;color:#000!impor=
+tant}[data-ogsc] .dealText{color:#ff8c8c!important}</style><!--[if gte mso =
+9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG />
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <style>
+        body, h1, h2, h3, h4, table, th, td, p, li, a, .sans, .fonts {
+            font-family: Helvetica, Arial, sans-serif !important;
+        }
+        [data-ogsc] .rootContent, [data-ogsc] .rootContent > table{
+          background: #181A1A !important;
+        }
+    </style>
+    <![endif]--></head><body class=3D"body" style=3D"word-spacing:normal;">=
+<img width=3D"1" height=3D"1" src=3D"https://www.amazon.de/gp/r.html?C=3D2I=
+76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:20251113100831875969124a2e40a=
+48ba873b226e0p0eu&R=3D16RW3XH26Y4BM&T=3DO&U=3Dhttps%3A%2F%2Fimages-eu.ssl-i=
+mages-amazon.com%2Fimages%2FG%2F01%2Fnav%2Ftransp.gif&H=3DFY0HAGFXW5FCKGWQT=
+05KRVCMARKA&ref_=3Dpe_200942531_1440959621_opens" alt=3D"" /><div style=3D"=
+display:none;font-size:1px;color:#ffffff;line-height:1px;max-height:0px;max=
+-width:0px;opacity:0;overflow:hidden;">Die Black Friday Woche l=C3=A4uft vo=
+m 20. Nov. - 1. Dez. Aber warum warten?&#847; &zwnj; &nbsp; &#8199; &shy;&#=
+847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &z=
+wnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &n=
+bsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#=
+8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &=
+shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#8=
+47; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zw=
+nj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nb=
+sp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8=
+199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &s=
+hy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#84=
+7; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwn=
+j; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbs=
+p; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#81=
+99; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &sh=
+y;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847=
+; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj=
+; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp=
+; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#819=
+9; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy=
+;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847;=
+ &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj;=
+ &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp;=
+ &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199=
+; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;=
+&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; =
+&zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; =
+&nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; =
+&#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199;=
+ &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&=
+#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &=
+zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &=
+nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &=
+#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; =
+&shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#=
+847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &z=
+wnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &n=
+bsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#=
+8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &=
+shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#8=
+47; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zw=
+nj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nb=
+sp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8=
+199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &s=
+hy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#84=
+7; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwn=
+j; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbs=
+p; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#81=
+99; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &sh=
+y;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847=
+; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj=
+; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp=
+; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#819=
+9; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy=
+;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847;=
+ &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj;=
+ &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp;=
+ &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199=
+; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;=
+&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; =
+&zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; =
+&nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; =
+&#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199;=
+ &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&=
+#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &=
+zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &=
+nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &=
+#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; =
+&shy;&#847; &zwnj; &nbsp; &#8199; &shy;</div><div class=3D"body" lang=3D"de=
+" dir=3D"auto"><!--[if mso | IE]><table align=3D"center" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" class=3D"rootContent-outlook" role=3D"presen=
+tation" style=3D"width:600px;" width=3D"600" bgcolor=3D"#ffffff" ><tr><td s=
+tyle=3D"line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![end=
+if]--><div class=3D"rootContent" style=3D"background:#ffffff;background-col=
+or:#ffffff;margin:0px auto;max-width:600px;"><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"b=
+ackground:#ffffff;background-color:#ffffff;width:100%;"><tbody><tr><td styl=
+e=3D"direction:ltr;font-size:0px;padding:0px 0px 0px 0px;text-align:left;">=
+<!--[if mso | IE]><table role=3D"presentation" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0"><![endif]--> <!--[if mso | IE]><tr><td align=3D"left" =
+class=3D"sonar-three-link-header-outlook sonar-three-link-header-v1-outlook=
+" width=3D"600px" ><table align=3D"center" border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" class=3D"rio-card-outlook" role=3D"presentation" style=3D"=
+width:600px;" width=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"line-heig=
+ht:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]--><div class=
+=3D"rio-card" style=3D"background:#ffffff;background-color:#ffffff;margin:0=
+px auto;border-radius:4px;max-width:600px;"><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"b=
+ackground:#ffffff;background-color:#ffffff;width:100%;border-radius:4px;"><=
+tbody><tr><td style=3D"direction:ltr;font-size:0px;padding:0px 0px 0px 0px;=
+text-align:left;"><!--[if mso | IE]><table role=3D"presentation" border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0"><tr><td align=3D"left" class=3D"" wi=
+dth=3D"600px" ><table align=3D"center" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" class=3D"" role=3D"presentation" style=3D"width:600px;" width=
+=3D"600" bgcolor=3D"#161D26" ><tr><td style=3D"line-height:0px;font-size:0p=
+x;mso-line-height-rule:exactly;"><![endif]--><div style=3D"background:#161D=
+26;background-color:#161D26;margin:0px auto;max-width:600px;"><table align=
+=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presen=
+tation" style=3D"background:#161D26;background-color:#161D26;width:100%;"><=
+tbody><tr><td style=3D"direction:ltr;font-size:0px;padding:8px 4px;text-ali=
+gn:left;"><!--[if mso | IE]><table role=3D"presentation" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0"><tr><td align=3D"left" class=3D"" style=3D"w=
+idth:592px;" ><![endif]--><div class=3D"mj-column-per-100 mj-outlook-group-=
+fix" style=3D"font-size:0;line-height:0;text-align:left;display:inline-bloc=
+k;width:100%;direction:ltr;"><!--[if mso | IE]><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" ><tr><td style=3D"align:l=
+eft;vertical-align:middle;width:592px;" ><![endif]--><div class=3D"mj-colum=
+n-per-100 mj-outlook-group-fix" style=3D"font-size:0px;text-align:left;dire=
+ction:ltr;display:inline-block;vertical-align:middle;width:100%;"><table bo=
+rder=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=
+=3D"100%"><tbody><tr><td style=3D"vertical-align:middle;padding:0;"><table =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" widt=
+h=3D"100%"><tbody><tr><td align=3D"center" style=3D"font-size:0px;padding:0=
+;word-break:break-word;"><div style=3D"font-family:Ember,'Amazon Ember',Ari=
+al,sans-serif;font-size:14px;font-weight:bold;letter-spacing:-.02em;line-he=
+ight:20px;text-align:center;color:#000000;"><mj-raw>    </mj-raw><a href=3D=
+"https://www.amazon.de/gp/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Dur=
+n:rtn:msg:20251113100831875969124a2e40a48ba873b226e0p0eu&R=3DTZLO0LU2C948&T=
+=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fhz%2Fwishlist%2Fintro%3Fref_%3Dpe_20=
+0942531_1440959621_TLH0001BT_TLH99&H=3DO80OGIHUXUFWGEEJYJ31PVSQL0UA&ref_=3D=
+pe_200942531_1440959621_TLH0001BT_TLH99" style=3D"color:#FFFFFF; text-decor=
+ation:none; white-space: nowrap !important;" data-sonar-role=3D"header">Ein=
+e Liste erstellen</a>&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0; <a href=3D"" styl=
+e=3D"color:#FFFFFF; text-decoration:none; white-space: nowrap !important;">=
+</a>&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0; <a href=3D"https://www.amazon.de/g=
+p/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:20251113100831=
+875969124a2e40a48ba873b226e0p0eu&R=3DFIWFEF0SOKSA&T=3DC&U=3Dhttps%3A%2F%2Fw=
+ww.amazon.de%2Fblackfriday%3Fref_%3Dpe_200942531_1440959621_TLH0003BT_TLH99=
+&H=3DITTSOY7PGGUCP2M85ZAJVEWZTUYA&ref_=3Dpe_200942531_1440959621_TLH0003BT_=
+TLH99" style=3D"color:#FFFFFF; text-decoration:none; white-space: nowrap !i=
+mportant;">Alltagsartikel</a><mj-raw></mj-raw></div></td></tr></tbody></tab=
+le></td></tr></tbody></table></div><!--[if mso | IE]></td></tr></table><![e=
+ndif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></t=
+body></table></div><!--[if mso | IE]></td></tr></table></td></tr></table><!=
+[endif]--></td></tr></tbody></table></div><!--[if mso | IE]></td></tr></tab=
+le></td></tr><![endif]--> <!--[if mso | IE]></table><![endif]--></td></tr><=
+/tbody></table></div><!--[if mso | IE]></td></tr></table><![endif]--><!--[i=
+f mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspac=
+ing=3D"0" class=3D"rootContent-outlook" role=3D"presentation" style=3D"widt=
+h:600px;" width=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"line-height:0=
+px;font-size:0px;mso-line-height-rule:exactly;"><![endif]--><div class=3D"r=
+ootContent" style=3D"background:#ffffff;background-color:#ffffff;margin:0px=
+ auto;max-width:600px;"><table align=3D"center" border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" role=3D"presentation" style=3D"background:#ffffff;bac=
+kground-color:#ffffff;width:100%;"><tbody><tr><td style=3D"direction:ltr;fo=
+nt-size:0px;padding:0px 0px 4px 0px;text-align:left;"><!--[if mso | IE]><ta=
+ble role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">=
+<![endif]--> <!--[if mso | IE]><tr><td align=3D"left" class=3D"sonar-hero-i=
+mage-outlook sonar-hero-image-v1-outlook" width=3D"600px" ><table align=3D"=
+center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"rio-card-=
+outlook" role=3D"presentation" style=3D"width:600px;" width=3D"600" bgcolor=
+=3D"#ffffff" ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-heigh=
+t-rule:exactly;"><![endif]--><div class=3D"rio-card" style=3D"background:#f=
+fffff;background-color:#ffffff;margin:0px auto;max-width:600px;"><table ali=
+gn=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pres=
+entation" style=3D"background:#ffffff;background-color:#ffffff;width:100%;"=
+><tbody><tr><td style=3D"direction:ltr;font-size:0px;padding:0;text-align:l=
+eft;"><!--[if mso | IE]><table role=3D"presentation" border=3D"0" cellpaddi=
+ng=3D"0" cellspacing=3D"0"><tr><td align=3D"left" class=3D"" style=3D"verti=
+cal-align:top;width:600px;" ><![endif]--><div class=3D"mj-column-per-100 mj=
+-outlook-group-fix" style=3D"font-size:0px;text-align:left;direction:ltr;di=
+splay:inline-block;vertical-align:top;width:100%;"><table border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody=
+><tr><td style=3D"vertical-align:top;padding:0;"><table border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody> =
+<tr><td align=3D"left" style=3D"font-size:0px;padding:0;word-break:break-wo=
+rd;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presen=
+tation" style=3D"border-collapse:collapse;border-spacing:0px;"><tbody><tr><=
+td style=3D"width:600px;"><a href=3D"https://www.amazon.de/gp/r.html?C=3D2I=
+76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:20251113100831875969124a2e40a=
+48ba873b226e0p0eu&R=3D2521WOIM29ZA9&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2=
+Fblackfriday%3Fref_%3Dpe_200942531_1440959621_HI0101IMG_HI99&H=3DSQXZK6ZQWQ=
+GJWOMOFAYVNYV1W0OA&ref_=3Dpe_200942531_1440959621_HI0101IMG_HI99" target=3D=
+"_blank"><img alt=3D"Jetzt Angebote f=C3=BCr Alltagsprodukte sichern" src=
+=3D"https://m.media-amazon.com/images/G/03/EU-Deals-Team/2025/BFW25/OB/Emai=
+l/DE_LUOB_EmailHero_Announcement_1800x711.jpg" style=3D"border:0;display:bl=
+ock;outline:none;text-decoration:none;height:auto;width:100%;font-size:15px=
+;" width=3D"600" height=3D"auto"></a></td></tr></tbody></table></td></tr></=
+tbody></table></td></tr></tbody></table></div><!--[if mso | IE]></td></tr><=
+/table><![endif]--></td></tr></tbody></table></div><!--[if mso | IE]></td><=
+/tr></table></td></tr><![endif]--> <!--[if mso | IE]></table><![endif]--></=
+td></tr></tbody></table></div><!--[if mso | IE]></td></tr></table><![endif]=
+--> <!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" class=3D"rootContent-outlook" role=3D"presentation" sty=
+le=3D"width:600px;" width=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"lin=
+e-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]--><div =
+class=3D"rootContent" style=3D"background:#ffffff;background-color:#ffffff;=
+margin:0px auto;max-width:600px;"><table align=3D"center" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"background:#=
+ffffff;background-color:#ffffff;width:100%;"><tbody><tr><td style=3D"direct=
+ion:ltr;font-size:0px;padding:4px 8px 4px 8px;text-align:left;"><!--[if mso=
+ | IE]><table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspac=
+ing=3D"0"><![endif]--><!--[if mso | IE]><tr><td align=3D"left" class=3D"son=
+ar-asin-grid-hve-outlook sonar-asin-grid-hve-v1-outlook" width=3D"600px" ><=
+table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" cla=
+ss=3D"rio-card-outlook" role=3D"presentation" style=3D"width:584px;" width=
+=3D"584" bgcolor=3D"#ffffff" ><tr><td style=3D"line-height:0px;font-size:0p=
+x;mso-line-height-rule:exactly;"><![endif]--><div class=3D"rio-card" style=
+=3D"background:#ffffff;background-color:#ffffff;margin:0px auto;border-radi=
+us:4px;max-width:584px;"><table align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"background:#ffffff;=
+background-color:#ffffff;width:100%;border-radius:4px;"><tbody><tr><td styl=
+e=3D"direction:ltr;font-size:0px;padding:4px 8px 4px 8px;text-align:left;">=
+<!--[if mso | IE]><table role=3D"presentation" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0"><tr><td align=3D"left" class=3D"" width=3D"584px" ><![=
+endif]-->  <table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=
+=3D"0" style=3D"color:#000000;font-family:Ember,'Amazon Ember',Arial,sans-s=
+erif;font-size:15px;line-height:22px;table-layout:auto;width:100%;border:no=
+ne;"><tr><td width=3D"65%"><div style=3D"font-family:Ember,'Amazon Ember',A=
+rial,sans-serif;font-size:15px;line-height:1;text-align:left;color:#000000;=
+"><h2 style=3D"margin:0;padding:0;font-family:Ember,'Amazon Ember',Arial,sa=
+ns-serif;font-weight:700;font-size:18px;line-height:22px;color:#0F1111;" cl=
+ass=3D"rio-header rio-header-29">Angebote auf Produkte des t=C3=A4glichen B=
+edarfs</h2></div></td></tr></table><div style=3D"height:8px;line-height:8px=
+;">&#8202;</div><!--[if mso | IE]></td></tr><tr><td align=3D"left" class=3D=
+"" width=3D"584px" ><![endif]--><table cellpadding=3D"0" cellspacing=3D"0" =
+width=3D"100%" border=3D"0" style=3D"color:#000000;font-family:Ember,'Amazo=
+n Ember',Arial,sans-serif;font-size:15px;line-height:22px;table-layout:auto=
+;width:100%;border:none;"><tr><td valign=3D"top" width=3D"49%" style=3D""> =
+   <table role=3D"presentation" style=3D"table-layout:fixed;width:100%;max-=
+width:100%;background-color:#f7f7f7;border-radius:8px;" class=3D"asin-conta=
+iner"><tr><td style=3D"padding:0px;"><table role=3D"presentation" class=3D"=
+rio-asin-container-image" width=3D"100%"><tr><td align=3D"center"><a href=
+=3D"https://www.amazon.de/gp/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=
+=3Durn:rtn:msg:20251113100831875969124a2e40a48ba873b226e0p0eu&R=3D3D1J0LKNU=
+ODMH&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fproduct%2FB0BLW493ZC%2F%3=
+Fref_%3Dpe_200942531_1440959621_AGH0200IMG_AGH99_2p_0_lm&H=3DQVYH3BDTSN41VD=
+MUHVHTGOQFDUAA&ref_=3Dpe_200942531_1440959621_AGH0200IMG_AGH99_2p_0_lm" tar=
+get=3D"_blank"><img src=3D"https://m.media-amazon.com/images/I/412h7NJ3puL.=
+_SR538,538_.jpg" alt=3D"Pampers Harmonie Aqua Feuchtt=C3=BCcher 24 Packunge=
+n mit jeweils 48 Feuchtt=C3=BCchern, 1152 Feuchtt=C3=BCcher, die helfen, de=
+n nat=C3=BCrlichen pH-Wert der Haut wiederherzustellen, leichte Lotion mit =
+99 Prozent Wasser" align=3D"center" width=3D"269" height=3D"269" style=3D"w=
+idth: 100%;height: auto;max-width:269px;max-height:269px;"></a></td></tr></=
+table><div style=3D"padding:4px;"> <mj-raw></mj-raw><table width=3D"100%" s=
+tyle=3D"width: 100%;" role=3D"presentation"><tbody><tr><td style=3D'text-al=
+ign: left; direction=3D"ltr" !important;'><table style=3D"border-spacing: 2=
+0px;" role=3D"presentation"><tr><td style=3D"text-align: left; height: 24px=
+;"><span style=3D"font-weight:700;font-size:11px;line-height:16px;color:#FF=
+FFFF;background-color:#CC0C39;padding:4px 6px 4px 6px;white-space:nowrap;bo=
+rder-radius:2px;">-20=C2=A0% </span></td><td style=3D"text-align: left;"><s=
+pan class=3D"priceBadge" style=3D"font-weight:700;font-size:11px;line-heigh=
+t:12px;padding-left:6px;display:block;">Fr=C3=BCher Black Friday</span></td=
+></tr> <tr><td style=3D"text-align=3Dleft; height: 16px; padding-top: 4px;"=
+><span class=3D"productHvePrimeDayPrice" style=3D"font-size:13px;font-weigh=
+t:400;line-height:16px;color:#0F1111;direction:ltr !important;white-space:n=
+owrap;">26.00=E2=82=AC </span></td></tr></table></td></tr></tbody></table><=
+mj-raw></mj-raw><div style=3D"height:4px;line-height:4px;">&#8202;</div><di=
+v style=3D"font-family:Ember,'Amazon Ember',Arial,sans-serif;font-size:15px=
+;font-weight:400;line-height:21px;text-align:left;color:#0F1111;"><span cla=
+ss=3D"rio-text rio-text-142"><div style=3D"width:270px;overflow:hidden;text=
+-overflow:ellipsis;white-space:nowrap;max-width:100%;">Pampers Harmonie Aqu=
+a...</div></span></div></div></td></tr></table></td><td width=3D"2%"><div>&=
+nbsp;</div></td>  <td valign=3D"top" width=3D"49%" style=3D"">    <table ro=
+le=3D"presentation" style=3D"table-layout:fixed;width:100%;max-width:100%;b=
+ackground-color:#f7f7f7;border-radius:8px;" class=3D"asin-container"><tr><t=
+d style=3D"padding:0px;"><table role=3D"presentation" class=3D"rio-asin-con=
+tainer-image" width=3D"100%"><tr><td align=3D"center"><a href=3D"https://ww=
+w.amazon.de/gp/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:2=
+0251113100831875969124a2e40a48ba873b226e0p0eu&R=3D3DH4SOWTPUFJB&T=3DC&U=3Dh=
+ttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fproduct%2FB0BS747TYL%2F%3Fref_%3Dpe_20094=
+2531_1440959621_AGH0201IMG_AGH99_2p_1_lm&H=3DAIENL5STVEG84TP8VFAHLGIOUHCA&r=
+ef_=3Dpe_200942531_1440959621_AGH0201IMG_AGH99_2p_1_lm" target=3D"_blank"><=
+img src=3D"https://m.media-amazon.com/images/I/51rquce6VsL._SR538,538_.jpg"=
+ alt=3D"Philips OneBlade Original Klingen - 5x Original-Ersatzklingen, Trim=
+men und Rasieren im Gesicht und am K=C3=B6rper, QP250/50" align=3D"center" =
+width=3D"269" height=3D"269" style=3D"width: 100%;height: auto;max-width:26=
+9px;max-height:269px;"></a></td></tr></table><div style=3D"padding:4px;"> <=
+mj-raw></mj-raw><table width=3D"100%" style=3D"width: 100%;" role=3D"presen=
+tation"><tbody><tr><td style=3D'text-align: left; direction=3D"ltr" !import=
+ant;'><table style=3D"border-spacing: 20px;" role=3D"presentation"><tr><td =
+style=3D"text-align: left; height: 24px;"><span style=3D"font-weight:700;fo=
+nt-size:11px;line-height:16px;color:#FFFFFF;background-color:#CC0C39;paddin=
+g:4px 6px 4px 6px;white-space:nowrap;border-radius:2px;">-36=C2=A0% </span>=
+</td><td style=3D"text-align: left;"><span class=3D"priceBadge" style=3D"fo=
+nt-weight:700;font-size:11px;line-height:12px;padding-left:6px;display:bloc=
+k;">Fr=C3=BCher Black Friday</span></td></tr> <tr><td style=3D"text-align=
+=3Dleft; height: 16px; padding-top: 4px;"><span class=3D"productHvePrimeDay=
+Price" style=3D"font-size:13px;font-weight:400;line-height:16px;color:#0F11=
+11;direction:ltr !important;white-space:nowrap;">34.99=E2=82=AC </span></td=
+></tr></table></td></tr></tbody></table><mj-raw></mj-raw><div style=3D"heig=
+ht:4px;line-height:4px;">&#8202;</div><div style=3D"font-family:Ember,'Amaz=
+on Ember',Arial,sans-serif;font-size:15px;font-weight:400;line-height:21px;=
+text-align:left;color:#0F1111;"><span class=3D"rio-text rio-text-142"><div =
+style=3D"width:270px;overflow:hidden;text-overflow:ellipsis;white-space:now=
+rap;max-width:100%;">Philips OneBlade Original...</div></span></div></div><=
+/td></tr></table></td></tr><tr>  <td valign=3D"top" width=3D"49%" style=3D"=
+padding-top:8px;">    <table role=3D"presentation" style=3D"table-layout:fi=
+xed;width:100%;max-width:100%;background-color:#f7f7f7;border-radius:8px;" =
+class=3D"asin-container"><tr><td style=3D"padding:0px;"><table role=3D"pres=
+entation" class=3D"rio-asin-container-image" width=3D"100%"><tr><td align=
+=3D"center"><a href=3D"https://www.amazon.de/gp/r.html?C=3D2I76WMTZBW2IS&K=
+=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:20251113100831875969124a2e40a48ba873b226e0=
+p0eu&R=3D2O1N5GX76H6XU&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fproduct=
+%2FB09FKFQP8T%2F%3Fref_%3Dpe_200942531_1440959621_AGH0202IMG_AGH99_2p_2_lm&=
+H=3DCAHZWQ1QA2KL8MOZPJAOUMLANFCA&ref_=3Dpe_200942531_1440959621_AGH0202IMG_=
+AGH99_2p_2_lm" target=3D"_blank"><img src=3D"https://m.media-amazon.com/ima=
+ges/I/41M7eHRuzoL._SR538,538_.jpg" alt=3D"Lindt LINDOR Schokoladen Kugeln V=
+ollmilch | ca. 80 Milch-Schokolade mit zartschmelzender F=C3=BCllung | Gro=
+=C3=9Fpackung, Pralinen-Geschenk, 1kg" align=3D"center" width=3D"269" heigh=
+t=3D"269" style=3D"width: 100%;height: auto;max-width:269px;max-height:269p=
+x;"></a></td></tr></table><div style=3D"padding:4px;"> <mj-raw></mj-raw><ta=
+ble width=3D"100%" style=3D"width: 100%;" role=3D"presentation"><tbody><tr>=
+<td style=3D'text-align: left; direction=3D"ltr" !important;'><table style=
+=3D"border-spacing: 20px;" role=3D"presentation"><tr><td style=3D"text-alig=
+n: left; height: 24px;"><span style=3D"font-weight:700;font-size:11px;line-=
+height:16px;color:#FFFFFF;background-color:#CC0C39;padding:4px 6px 4px 6px;=
+white-space:nowrap;border-radius:2px;">-33=C2=A0% </span></td><td style=3D"=
+text-align: left;"><span class=3D"priceBadge" style=3D"font-weight:700;font=
+-size:11px;line-height:12px;padding-left:6px;display:block;">Fr=C3=BCher Bl=
+ack Friday</span></td></tr> <tr><td style=3D"text-align=3Dleft; height: 16p=
+x; padding-top: 4px;"><span class=3D"productHvePrimeDayPrice" style=3D"font=
+-size:13px;font-weight:400;line-height:16px;color:#0F1111;direction:ltr !im=
+portant;white-space:nowrap;">28.99=E2=82=AC </span></td></tr></table></td><=
+/tr></tbody></table><mj-raw></mj-raw><div style=3D"height:4px;line-height:4=
+px;">&#8202;</div><div style=3D"font-family:Ember,'Amazon Ember',Arial,sans=
+-serif;font-size:15px;font-weight:400;line-height:21px;text-align:left;colo=
+r:#0F1111;"><span class=3D"rio-text rio-text-142"><div style=3D"width:270px=
+;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%;"=
+>Lindt LINDOR Schokoladen Kugeln...</div></span></div></div></td></tr></tab=
+le></td><td width=3D"2%"><div>&nbsp;</div></td>  <td valign=3D"top" width=
+=3D"49%" style=3D"padding-top:8px;">    <table role=3D"presentation" style=
+=3D"table-layout:fixed;width:100%;max-width:100%;background-color:#f7f7f7;b=
+order-radius:8px;" class=3D"asin-container"><tr><td style=3D"padding:0px;">=
+<table role=3D"presentation" class=3D"rio-asin-container-image" width=3D"10=
+0%"><tr><td align=3D"center"><a href=3D"https://www.amazon.de/gp/r.html?C=
+=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:20251113100831875969124a=
+2e40a48ba873b226e0p0eu&R=3D123SS05UWOAUZ&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon=
+.de%2Fgp%2Fproduct%2FB093C9B1HK%2F%3Fref_%3Dpe_200942531_1440959621_AGH0203=
+IMG_AGH99_2p_3_lm&H=3DNPW7LIJWFZINAIHH9ASVNYP4W9CA&ref_=3Dpe_200942531_1440=
+959621_AGH0203IMG_AGH99_2p_3_lm" target=3D"_blank"><img src=3D"https://m.me=
+dia-amazon.com/images/I/51XcKpjHGBL._SR538,538_.jpg" alt=3D"DURACELL Plus A=
+A-Batterien (24er-Pack) =E2=80=93 Alkaline-Batterien 1,5 V" align=3D"center=
+" width=3D"269" height=3D"269" style=3D"width: 100%;height: auto;max-width:=
+269px;max-height:269px;"></a></td></tr></table><div style=3D"padding:4px;">=
+ <mj-raw></mj-raw><table width=3D"100%" style=3D"width: 100%;" role=3D"pres=
+entation"><tbody><tr><td style=3D'text-align: left; direction=3D"ltr" !impo=
+rtant;'><table style=3D"border-spacing: 20px;" role=3D"presentation"><tr><t=
+d style=3D"text-align: left; height: 24px;"><span style=3D"font-weight:700;=
+font-size:11px;line-height:16px;color:#FFFFFF;background-color:#CC0C39;padd=
+ing:4px 6px 4px 6px;white-space:nowrap;border-radius:2px;">-31=C2=A0% </spa=
+n></td><td style=3D"text-align: left;"><span class=3D"priceBadge" style=3D"=
+font-weight:700;font-size:11px;line-height:12px;padding-left:6px;display:bl=
+ock;">Fr=C3=BCher Black Friday</span></td></tr> <tr><td style=3D"text-align=
+=3Dleft; height: 16px; padding-top: 4px;"><span class=3D"productHvePrimeDay=
+Price" style=3D"font-size:13px;font-weight:400;line-height:16px;color:#0F11=
+11;direction:ltr !important;white-space:nowrap;">17.99=E2=82=AC </span></td=
+></tr></table></td></tr></tbody></table><mj-raw></mj-raw><div style=3D"heig=
+ht:4px;line-height:4px;">&#8202;</div><div style=3D"font-family:Ember,'Amaz=
+on Ember',Arial,sans-serif;font-size:15px;font-weight:400;line-height:21px;=
+text-align:left;color:#0F1111;"><span class=3D"rio-text rio-text-142"><div =
+style=3D"width:270px;overflow:hidden;text-overflow:ellipsis;white-space:now=
+rap;max-width:100%;">DURACELL Plus AA-Batterien...</div></span></div></div>=
+</td></tr></table></td>  </tr></table><!--[if mso | IE]></td></tr></table><=
+![endif]--></td></tr></tbody></table></div><!--[if mso | IE]></td></tr></ta=
+ble></td></tr><![endif]-->   <!--[if mso | IE]></table><![endif]--></td></t=
+r></tbody></table></div><!--[if mso | IE]></td></tr></table><![endif]--> <!=
+--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" class=3D"rootContent-outlook" role=3D"presentation" style=3D"=
+width:600px;" width=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"line-heig=
+ht:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]--><div class=
+=3D"rootContent" style=3D"background:#ffffff;background-color:#ffffff;margi=
+n:0px auto;max-width:600px;"><table align=3D"center" border=3D"0" cellpaddi=
+ng=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"background:#fffff=
+f;background-color:#ffffff;width:100%;"><tbody><tr><td style=3D"direction:l=
+tr;font-size:0px;padding:4px 8px 4px 8px;text-align:left;"><!--[if mso | IE=
+]><table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0"><![endif]--> <!--[if mso | IE]><tr><td align=3D"left" class=3D"sonar=
+-banner-image-outlook sonar-banner-image-small-outlook" width=3D"600px" ><t=
+able align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" clas=
+s=3D"rio-card-outlook" role=3D"presentation" style=3D"width:584px;" width=
+=3D"584" bgcolor=3D"#ffffff" ><tr><td style=3D"line-height:0px;font-size:0p=
+x;mso-line-height-rule:exactly;"><![endif]--><div class=3D"rio-card" style=
+=3D"background:#ffffff;background-color:#ffffff;margin:0px auto;border-radi=
+us:4px;max-width:584px;"><table align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"background:#ffffff;=
+background-color:#ffffff;width:100%;border-radius:4px;"><tbody><tr><td styl=
+e=3D"direction:ltr;font-size:0px;padding:4px 8px 4px 8px;text-align:left;">=
+<!--[if mso | IE]><table role=3D"presentation" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0"><tr><td align=3D"left" class=3D"" width=3D"584px" ><ta=
+ble align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=
+=3D"" role=3D"presentation" style=3D"width:568px;" width=3D"568" bgcolor=3D=
+"#0578ff" ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-height-r=
+ule:exactly;"><![endif]--><div style=3D"background:#0578ff;background-color=
+:#0578ff;margin:0px auto;border-radius:8px;max-width:568px;"><table align=
+=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presen=
+tation" style=3D"background:#0578ff;background-color:#0578ff;width:100%;bor=
+der-radius:8px;"><tbody><tr><td style=3D"direction:ltr;font-size:0px;paddin=
+g:0;padding-left:16px;padding-right:16px;text-align:left;"><!--[if mso | IE=
+]><table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0"><tr><td align=3D"left" class=3D"" style=3D"width:536px;" ><![endif]-=
+-><div class=3D"mj-column-per-100 mj-outlook-group-fix" style=3D"font-size:=
+0;line-height:0;text-align:left;display:inline-block;width:100%;direction:l=
+tr;"><!--[if mso | IE]><table border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" ><tr><td style=3D"align:left;vertical-align:middl=
+e;width:321px;" ><![endif]--><div class=3D"mj-column-per-60 mj-outlook-grou=
+p-fix" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-=
+block;vertical-align:middle;width:60%;"><table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><td st=
+yle=3D"vertical-align:middle;padding:0;"><table border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><td a=
+lign=3D"left" style=3D"font-size:0px;padding:0;word-break:break-word;"> <di=
+v class=3D"mj-column-px-NaN mj-outlook-group-fix" style=3D"font-size:0px;te=
+xt-align:left;direction:ltr;display:inline-block;vertical-align:top;width:1=
+00%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" width=3D"100%"><tbody><tr><td style=3D"vertical-align:top;padding:=
+0;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"present=
+ation" width=3D"100%"><tbody><tr><td align=3D"left" style=3D"font-size:0px;=
+padding:0;padding-top:14px;padding-bottom:14px;word-break:break-word;"><div=
+ style=3D"font-family:Ember,'Amazon Ember',Arial,sans-serif;font-size:13px;=
+font-weight:700;line-height:18px;text-align:left;color:#ffffff;"><span clas=
+s=3D"rio-text rio-text-148">Angebote mit schneller, kostenloser Lieferung. =
+Entdecke Prime 30 Tage gratis*.</span></div></td></tr></tbody></table></td>=
+</tr></tbody></table></div></td></tr></tbody></table></td></tr></tbody></ta=
+ble></div><!--[if mso | IE]></td><td style=3D"align:left;vertical-align:mid=
+dle;width:214px;" ><![endif]--><div class=3D"mj-column-per-40 mj-outlook-gr=
+oup-fix" style=3D"font-size:0px;text-align:left;direction:ltr;display:inlin=
+e-block;vertical-align:middle;width:40%;"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><t=
+d style=3D"vertical-align:middle;padding:0;"><table border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><=
+td align=3D"left" style=3D"font-size:0px;padding:0;word-break:break-word;">=
+  <div class=3D"mj-column-px-NaN mj-outlook-group-fix" style=3D"font-size:0=
+px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;wi=
+dth:100%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"=
+presentation" width=3D"100%"><tbody><tr><td style=3D"vertical-align:top;pad=
+ding:0;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pr=
+esentation" width=3D"100%"><tbody><tr><td align=3D"left" style=3D"font-size=
+:0px;padding:0;word-break:break-word;"><div style=3D"font-family:Ember,'Ama=
+zon Ember',Arial,sans-serif;font-size:18px;font-weight:400;line-height:22px=
+;text-align:right;color:#0F1111;"><span class=3D"rio-text rio-text-149"><!-=
+-[if mso | IE]><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"border-bottom:solid 1px #0F1111; margin:0px auto;" role=3D"presentatio=
+n"><tr><td><![endif]--> <a href=3D"https://www.amazon.de/gp/r.html?C=3D2I76=
+WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:20251113100831875969124a2e40a48=
+ba873b226e0p0eu&R=3D3VLHYCPXZ58R5&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fa=
+mazonprime%3Fpmg_lf_eu10_p1_acq_em_ban_bfw25%26ref_%3Dpe_200942531_14409596=
+21_BIS0501link_BIS99&H=3DBQUNTQDSPFJGZKYFWZWP2HTRDUIA&ref_=3Dpe_200942531_1=
+440959621_BIS0501link_BIS99" align=3D"right" style=3D"color:#ffffff !import=
+ant; text-decoration: underline !important;">Jetzt anmelden</a> <!--[if mso=
+ | IE]></tr></table></span><![endif]--></span></div></td></tr></tbody></tab=
+le></td></tr></tbody></table></div></td></tr></tbody></table></td></tr></tb=
+ody></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!-=
+-[if mso | IE]></td></tr></table><![endif]--></td></tr></tbody></table></di=
+v><!--[if mso | IE]></td></tr></table></td></tr></table><![endif]--></td></=
+tr></tbody></table></div><!--[if mso | IE]></td></tr></table></td></tr><![e=
+ndif]--> <!--[if mso | IE]></table><![endif]--></td></tr></tbody></table></=
+div><!--[if mso | IE]></td></tr></table><![endif]--> <!--[if mso | IE]><tab=
+le align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=
+=3D"rootContent-outlook" role=3D"presentation" style=3D"width:600px;" width=
+=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"line-height:0px;font-size:0p=
+x;mso-line-height-rule:exactly;"><![endif]--><div class=3D"rootContent" sty=
+le=3D"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width=
+:600px;"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"background:#ffffff;background-color:#=
+ffffff;width:100%;"><tbody><tr><td style=3D"direction:ltr;font-size:0px;pad=
+ding:4px 8px 4px 8px;text-align:left;"><!--[if mso | IE]><table role=3D"pre=
+sentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><![endif]-->  <=
+!--[if mso | IE]></table><![endif]--></td></tr></tbody></table></div><!--[i=
+f mso | IE]></td></tr></table><![endif]--><!--[if mso | IE]><table align=3D=
+"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"rootCont=
+ent-outlook" role=3D"presentation" style=3D"width:600px;" width=3D"600" bgc=
+olor=3D"#ffffff" ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-h=
+eight-rule:exactly;"><![endif]--><div class=3D"rootContent" style=3D"backgr=
+ound:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;"><ta=
+ble align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"background:#ffffff;background-color:#ffffff;widt=
+h:100%;"><tbody><tr><td style=3D"direction:ltr;font-size:0px;padding:4px 8p=
+x 4px 8px;text-align:left;"><!--[if mso | IE]><table role=3D"presentation" =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><![endif]-->     <!--[if m=
+so | IE]><tr><td align=3D"left" class=3D"sonar-category-grid-hve-outlook so=
+nar-category-grid-hve-v1-outlook" width=3D"600px" ><table align=3D"center" =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"rio-card-outlook"=
+ role=3D"presentation" style=3D"width:584px;" width=3D"584" bgcolor=3D"#fff=
+fff" ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-height-rule:e=
+xactly;"><![endif]--><div class=3D"rio-card" style=3D"background:#ffffff;ba=
+ckground-color:#ffffff;margin:0px auto;border-radius:4px;max-width:584px;">=
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation" style=3D"background:#ffffff;background-color:#ffffff;wi=
+dth:100%;border-radius:4px;"><tbody><tr><td style=3D"direction:ltr;font-siz=
+e:0px;padding:0px 8px 0px 8px;text-align:left;"><!--[if mso | IE]><table ro=
+le=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><t=
+d align=3D"left" class=3D"" width=3D"584px" ><![endif]-->  <table cellpaddi=
+ng=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0" style=3D"color:#0000=
+00;font-family:Ember,'Amazon Ember',Arial,sans-serif;font-size:15px;line-he=
+ight:22px;table-layout:auto;width:100%;border:none;"><tr><td width=3D"65%">=
+<div style=3D"font-family:Ember,'Amazon Ember',Arial,sans-serif;font-size:1=
+5px;line-height:1;text-align:left;color:#000000;"><h2 style=3D"margin:0;pad=
+ding:0;font-family:Ember,'Amazon Ember',Arial,sans-serif;font-weight:700;fo=
+nt-size:18px;line-height:22px;color:#0F1111;" class=3D"rio-header rio-heade=
+r-31">Hol dir Angebote f=C3=BCr Alltagsprodukte</h2></div></td><td width=3D=
+"35%" align=3D"right">  <div style=3D"font-family:Ember,'Amazon Ember',Aria=
+l,sans-serif;font-size:15px;font-weight:400;line-height:21px;text-align:rig=
+ht;color:#0F1111;"><span class=3D"rio-text rio-text-152"><a href=3D"https:/=
+/www.amazon.de/gp/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:ms=
+g:20251113100831875969124a2e40a48ba873b226e0p0eu&R=3D2JPPOXJEBJDL3&T=3DC&U=
+=3Dhttps%3A%2F%2Fwww.amazon.de%2Fblackfriday%3Fref_%3Dpe_200942531_14409596=
+21_CGH0701BT_CGH99&H=3DQKUU3OURU8XMHQAXGXIYAMUNPBSA&ref_=3Dpe_200942531_144=
+0959621_CGH0701BT_CGH99" style=3D"text-decoration: underline !important;col=
+or:#0F1111;" target=3D"_blank">Mehr erfahren</a></span></div></td></tr></ta=
+ble><div style=3D"height:8px;line-height:8px;">&#8202;</div><!--[if mso | I=
+E]></td></tr><tr><td align=3D"left" class=3D"" width=3D"584px" ><table alig=
+n=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" ro=
+le=3D"presentation" style=3D"width:568px;" width=3D"568" ><tr><td style=3D"=
+line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]--><d=
+iv style=3D"margin:0px auto;max-width:568px;"><table align=3D"center" borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"=
+width:100%;"><tbody><tr><td style=3D"direction:ltr;font-size:0px;padding:0;=
+text-align:left;"><!--[if mso | IE]><table role=3D"presentation" border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0"><tr><td align=3D"left" class=3D"" st=
+yle=3D"width:568px;" ><![endif]--><div class=3D"mj-column-per-100 mj-outloo=
+k-group-fix" style=3D"font-size:0;line-height:0;text-align:left;display:inl=
+ine-block;width:100%;direction:ltr;"><!--[if mso | IE]><table border=3D"0" =
+cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" ><tr><![endif]-->=
+ <!--[if mso | IE]><td style=3D"align:left;vertical-align:top;width:284px;"=
+ ><![endif]--><div class=3D"mj-column-per-50 mj-outlook-group-fix" style=3D=
+"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-=
+align:top;width:50%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" role=3D"presentation" width=3D"100%"><tbody><tr><td style=3D"vertical-al=
+ign:top;padding:0;padding-top:4px;padding-right:4px;padding-bottom:4px;padd=
+ing-left:4px;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" width=3D"100%"><tbody><tr><td align=3D"left" style=3D"fon=
+t-size:0px;padding:0;word-break:break-word;">    <a href=3D"https://www.ama=
+zon.de/gp/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:202511=
+13100831875969124a2e40a48ba873b226e0p0eu&R=3DK8FXRGDM5WAG&T=3DC&U=3Dhttps%3=
+A%2F%2Fwww.amazon.de%2Fevents%2Fblackfriday%3Fdiscounts-widget%3D%252522%25=
+257B%25255C%252522state%25255C%252522%25253A%25257B%25255C%252522refinement=
+Filters%25255C%252522%25253A%25257B%25257D%25257D%25252C%25255C%252522versi=
+on%25255C%252522%25253A1%25257D%252522%26bubble-id%3Ddeals-collection-healt=
+h-and-personal-care%26ref_%3Dpe_200942531_1440959621_CGH0700IMG_CGH99%23dea=
+lsGridLinkAnchor&H=3DQSNZFGOE4XVX3MPJ1HWN5YC8GU4A&ref_=3Dpe_200942531_14409=
+59621_CGH0700IMG_CGH99" target=3D"_blank"> <img width=3D"276" src=3D"https:=
+//m.media-amazon.com/images/G/02/EU-Deals-Team/2025/BFW25/OB/Email/DOOB_Cat=
+egory2_ShopByCatPersonalCare_Orange_840x420.png" alt=3D"Drogerie" align=3D"=
+center" style=3D"width:100%;max-width:276px;display:block;border-radius:8px=
+;"> </a>  <div style=3D"height:4px;line-height:4px;">&#8202;</div><div styl=
+e=3D"font-family:Ember,'Amazon Ember',Arial,sans-serif;font-size:15px;font-=
+weight:400;line-height:20px;text-align:left;color:#0F1111;"><span class=3D"=
+rio-text rio-text-154">Drogerie</span></div></td></tr></tbody></table></td>=
+</tr></tbody></table></div><!--[if mso | IE]></td><![endif]--> <!--[if mso =
+| IE]><td style=3D"align:left;vertical-align:top;width:284px;" ><![endif]--=
+><div class=3D"mj-column-per-50 mj-outlook-group-fix" style=3D"font-size:0p=
+x;text-align:left;direction:ltr;display:inline-block;vertical-align:top;wid=
+th:50%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pr=
+esentation" width=3D"100%"><tbody><tr><td style=3D"vertical-align:top;paddi=
+ng:0;padding-top:4px;padding-right:4px;padding-bottom:4px;padding-left:4px;=
+"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentat=
+ion" width=3D"100%"><tbody><tr><td align=3D"left" style=3D"font-size:0px;pa=
+dding:0;word-break:break-word;">    <a href=3D"https://www.amazon.de/gp/r.h=
+tml?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:2025111310083187596=
+9124a2e40a48ba873b226e0p0eu&R=3D1R2MEL93V0BXI&T=3DC&U=3Dhttps%3A%2F%2Fwww.a=
+mazon.de%2Fevents%2Fblackfriday%3Fdiscounts-widget%3D%252522%25257B%25255C%=
+252522state%25255C%252522%25253A%25257B%25255C%252522refinementFilters%2525=
+5C%252522%25253A%25257B%25257D%25257D%25252C%25255C%252522version%25255C%25=
+2522%25253A1%25257D%252522%26bubble-id%3Ddeals-collection-beauty%26ref_%3Dp=
+e_200942531_1440959621_CGH0701IMG_CGH99%23dealsGridLinkAnchor&H=3DILYVMXSQB=
+H0NH2NEAPVD7ZCKZZSA&ref_=3Dpe_200942531_1440959621_CGH0701IMG_CGH99" target=
+=3D"_blank"> <img width=3D"276" src=3D"https://m.media-amazon.com/images/G/=
+02/EU-Deals-Team/2025/BFW25/OB/Email/DOOB_Category2_ShopByCatBeauty_Orange_=
+840x420.png" alt=3D"Kosmetik" align=3D"center" style=3D"width:100%;max-widt=
+h:276px;display:block;border-radius:8px;"> </a>  <div style=3D"height:4px;l=
+ine-height:4px;">&#8202;</div><div style=3D"font-family:Ember,'Amazon Ember=
+',Arial,sans-serif;font-size:15px;font-weight:400;line-height:20px;text-ali=
+gn:left;color:#0F1111;"><span class=3D"rio-text rio-text-154">Kosmetik</spa=
+n></div></td></tr></tbody></table></td></tr></tbody></table></div><!--[if m=
+so | IE]></td><![endif]--><!--[if mso | IE]></tr><tr><![endif]-->  <!--[if =
+mso | IE]><td style=3D"align:left;vertical-align:top;width:284px;" ><![endi=
+f]--><div class=3D"mj-column-per-50 mj-outlook-group-fix" style=3D"font-siz=
+e:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top=
+;width:50%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" width=3D"100%"><tbody><tr><td style=3D"vertical-align:top=
+;padding:0;padding-top:4px;padding-right:4px;padding-bottom:4px;padding-lef=
+t:4px;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pre=
+sentation" width=3D"100%"><tbody><tr><td align=3D"left" style=3D"font-size:=
+0px;padding:0;word-break:break-word;">    <a href=3D"https://www.amazon.de/=
+gp/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:2025111310083=
+1875969124a2e40a48ba873b226e0p0eu&R=3D3PJEYBTUJQUX5&T=3DC&U=3Dhttps%3A%2F%2=
+Fwww.amazon.de%2Fevents%2Fblackfriday%3Fdiscounts-widget%3D%252522%25257B%2=
+5255C%252522state%25255C%252522%25253A%25257B%25255C%252522refinementFilter=
+s%25255C%252522%25253A%25257B%25257D%25257D%25252C%25255C%252522version%252=
+55C%252522%25253A1%25257D%252522%26bubble-id%3Ddeals-collection-pet-product=
+s%26ref_%3Dpe_200942531_1440959621_CGH0702IMG_CGH99%23dealsGridLinkAnchor&H=
+=3DGKJDUTCBIGLQZ2CZJLJDHZ0FCZ4A&ref_=3Dpe_200942531_1440959621_CGH0702IMG_C=
+GH99" target=3D"_blank"> <img width=3D"276" src=3D"https://m.media-amazon.c=
+om/images/G/02/EU-Deals-Team/2025/BFW25/OB/Email/DOOB_Category2_3D_ShopByCa=
+tPetProducts_840x420.png" alt=3D"Tierbedarf" align=3D"center" style=3D"widt=
+h:100%;max-width:276px;display:block;border-radius:8px;"> </a>  <div style=
+=3D"height:4px;line-height:4px;">&#8202;</div><div style=3D"font-family:Emb=
+er,'Amazon Ember',Arial,sans-serif;font-size:15px;font-weight:400;line-heig=
+ht:20px;text-align:left;color:#0F1111;"><span class=3D"rio-text rio-text-15=
+4">Tierbedarf</span></div></td></tr></tbody></table></td></tr></tbody></tab=
+le></div><!--[if mso | IE]></td><![endif]--> <!--[if mso | IE]><td style=3D=
+"align:left;vertical-align:top;width:284px;" ><![endif]--><div class=3D"mj-=
+column-per-50 mj-outlook-group-fix" style=3D"font-size:0px;text-align:left;=
+direction:ltr;display:inline-block;vertical-align:top;width:50%;"><table bo=
+rder=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=
+=3D"100%"><tbody><tr><td style=3D"vertical-align:top;padding:0;padding-top:=
+4px;padding-right:4px;padding-bottom:4px;padding-left:4px;"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"1=
+00%"><tbody><tr><td align=3D"left" style=3D"font-size:0px;padding:0;word-br=
+eak:break-word;">    <a href=3D"https://www.amazon.de/gp/r.html?C=3D2I76WMT=
+ZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:20251113100831875969124a2e40a48ba8=
+73b226e0p0eu&R=3D1JMM9VBMKPQMA&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Feven=
+ts%2Fblackfriday%3Fdiscounts-widget%3D%252522%25257B%25255C%252522state%252=
+55C%252522%25253A%25257B%25255C%252522refinementFilters%25255C%252522%25253=
+A%25257B%25257D%25257D%25252C%25255C%252522version%25255C%252522%25253A1%25=
+257D%252522%26bubble-id%3Ddeals-collection-home-and-kitchen%26ref_%3Dpe_200=
+942531_1440959621_CGH0703IMG_CGH99%23dealsGridLinkAnchor&H=3DSVTGU9UL7LXJRU=
+DSPJ7FBGPC5USA&ref_=3Dpe_200942531_1440959621_CGH0703IMG_CGH99" target=3D"_=
+blank"> <img width=3D"276" src=3D"https://m.media-amazon.com/images/G/02/EU=
+-Deals-Team/2025/BFW25/OB/Email/DOOB_Category2_3D_ShopByCatHomeKitchen_840x=
+420.png" alt=3D"K=C3=BCche &amp; Haushalt" align=3D"center" style=3D"width:=
+100%;max-width:276px;display:block;border-radius:8px;"> </a>  <div style=3D=
+"height:4px;line-height:4px;">&#8202;</div><div style=3D"font-family:Ember,=
+'Amazon Ember',Arial,sans-serif;font-size:15px;font-weight:400;line-height:=
+20px;text-align:left;color:#0F1111;"><span class=3D"rio-text rio-text-154">=
+K=C3=BCche &amp; Haushalt</span></div></td></tr></tbody></table></td></tr><=
+/tbody></table></div><!--[if mso | IE]></td><![endif]--><!--[if mso | IE]><=
+/tr><tr><![endif]-->  <!--[if mso | IE]></tr></table><![endif]--></div><!--=
+[if mso | IE]></td></tr></table><![endif]--></td></tr></tbody></table></div=
+><!--[if mso | IE]></td></tr></table></td></tr></table><![endif]--></td></t=
+r></tbody></table></div><!--[if mso | IE]></td></tr></table></td></tr><![en=
+dif]--> <!--[if mso | IE]></table><![endif]--></td></tr></tbody></table></d=
+iv><!--[if mso | IE]></td></tr></table><![endif]--><!--[if mso | IE]><table=
+ align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D=
+"rootContent-outlook" role=3D"presentation" style=3D"width:600px;" width=3D=
+"600" bgcolor=3D"#ffffff" ><tr><td style=3D"line-height:0px;font-size:0px;m=
+so-line-height-rule:exactly;"><![endif]--><div class=3D"rootContent" style=
+=3D"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:6=
+00px;"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"background:#ffffff;background-color:#=
+ffffff;width:100%;"><tbody><tr><td style=3D"direction:ltr;font-size:0px;pad=
+ding:4px 8px 4px 8px;text-align:left;"><!--[if mso | IE]><table role=3D"pre=
+sentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><![endif]--> <!=
+--[if mso | IE]><tr><td align=3D"left" class=3D"sonar-banner-image-outlook =
+sonar-banner-image-medium-outlook" width=3D"600px" ><table align=3D"center"=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"rio-card-outlook=
+" role=3D"presentation" style=3D"width:584px;" width=3D"584" bgcolor=3D"#ff=
+ffff" ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-height-rule:=
+exactly;"><![endif]--><div class=3D"rio-card" style=3D"background:#ffffff;b=
+ackground-color:#ffffff;margin:0px auto;border-radius:4px;max-width:584px;"=
+><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" style=3D"background:#ffffff;background-color:#ffffff;w=
+idth:100%;border-radius:4px;"><tbody><tr><td style=3D"direction:ltr;font-si=
+ze:0px;padding:4px 8px 4px 8px;text-align:left;"><!--[if mso | IE]><table r=
+ole=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><=
+td align=3D"left" class=3D"" width=3D"584px" ><table align=3D"center" borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation=
+" style=3D"width:568px;" width=3D"568" bgcolor=3D"#FF6200" ><tr><td style=
+=3D"line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-=
+-><div style=3D"background:#FF6200;background-color:#FF6200;margin:0px auto=
+;border-radius:8px !important;max-width:568px;"><table align=3D"center" bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=
+=3D"background:#FF6200;background-color:#FF6200;width:100%;border-radius:8p=
+x !important;"><tbody><tr><td style=3D"direction:ltr;font-size:0px;padding:=
+0px 16px 0px 16px;text-align:left;"><!--[if mso | IE]><table role=3D"presen=
+tation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><td align=3D"l=
+eft" class=3D"" style=3D"width:536px;" ><![endif]--><div class=3D"mj-column=
+-per-100 mj-outlook-group-fix" style=3D"font-size:0;line-height:0;text-alig=
+n:left;display:inline-block;width:100%;direction:ltr;"><!--[if mso | IE]><t=
+able border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation"=
+ ><tr><td style=3D"align:left;vertical-align:middle;width:268px;" ><![endif=
+]--><div class=3D"mj-column-per-50 mj-outlook-group-fix" style=3D"font-size=
+:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:midd=
+le;width:50%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" width=3D"100%"><tbody><tr><td style=3D"vertical-align:mid=
+dle;padding:0;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" width=3D"100%"><tbody><tr><td align=3D"left" style=3D"fo=
+nt-size:0px;padding:0;word-break:break-word;">  <div style=3D"font-family:E=
+mber,'Amazon Ember',Arial,sans-serif;font-size:15px;font-weight:700;line-he=
+ight:21px;text-align:left;color:#ffffff !important;"><span class=3D"rio-tex=
+t rio-text-155">Kaufe 2 und spare 40% bei Amazon Haul</span></div><div styl=
+e=3D"font-family:Ember,'Amazon Ember',Arial,sans-serif;font-size:15px;font-=
+weight:400;line-height:21px;text-align:left;color:#0F1111;"><span class=3D"=
+rio-text rio-text-156"><!--[if mso | IE]><table border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" style=3D"border-bottom:solid 1px #0F1111; margin:0px =
+auto;" role=3D"presentation"><tr><td><![endif]--> <a style=3D"text-decorati=
+on: underline !important; color:#ffffff !important;" href=3D"https://www.am=
+azon.de/gp/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:20251=
+113100831875969124a2e40a48ba873b226e0p0eu&R=3D36K1W9M5W9X40&T=3DC&U=3Dhttps=
+%3A%2F%2Fwww.amazon.de%2Fhaul%2Fstore%3Fref_%3Dpe_200942531_1440959621_BIM0=
+801link_BIM99_hul_ea_m_de_b_1125bfw_&H=3DHILNX5PDICLTHTALIXXGW5VI35EA&ref_=
+=3Dpe_200942531_1440959621_BIM0801link_BIM99_hul_ea_m_de_b_1125bfw_" align=
+=3D"left">Mehr entdecken </a><!--[if mso | IE]></tr></table></span><![endif=
+]--></span></div></td></tr></tbody></table></td></tr></tbody></table></div>=
+<!--[if mso | IE]></td><td style=3D"align:left;vertical-align:middle;width:=
+268px;" ><![endif]--><div class=3D"mj-column-per-50 mj-outlook-group-fix" s=
+tyle=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;ve=
+rtical-align:middle;width:50%;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><td style=3D"v=
+ertical-align:middle;padding:0;"><table border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><td align=3D"=
+left" style=3D"font-size:0px;padding:0;word-break:break-word;"> <table bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D=
+"border-collapse:collapse;border-spacing:0px;"><tbody><tr><td style=3D"widt=
+h:268px;"><img alt=3D"Kaufe 2 und spare 40% bei Amazon Haul" src=3D"https:/=
+/m.media-amazon.com/images/G/03/EU_Stores/Haul/2025/November/BFW25_Campaign=
+/EU5/DE/BannerA1_Haul_840x420_v2.png" style=3D"border:0;display:block;outli=
+ne:none;text-decoration:none;height:auto;width:100%;font-size:15px;" width=
+=3D"268" height=3D"auto"></td></tr></tbody></table></td></tr></tbody></tabl=
+e></td></tr></tbody></table></div><!--[if mso | IE]></td></tr></table><![en=
+dif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></tb=
+ody></table></div><!--[if mso | IE]></td></tr></table></td></tr></table><![=
+endif]--></td></tr></tbody></table></div><!--[if mso | IE]></td></tr></tabl=
+e></td></tr><![endif]-->  <!--[if mso | IE]></table><![endif]--></td></tr><=
+/tbody></table></div><!--[if mso | IE]></td></tr></table><![endif]--><!--[i=
+f mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspac=
+ing=3D"0" class=3D"rootContent-outlook" role=3D"presentation" style=3D"widt=
+h:600px;" width=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"line-height:0=
+px;font-size:0px;mso-line-height-rule:exactly;"><![endif]--><div class=3D"r=
+ootContent" style=3D"background:#ffffff;background-color:#ffffff;margin:0px=
+ auto;max-width:600px;"><table align=3D"center" border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" role=3D"presentation" style=3D"background:#ffffff;bac=
+kground-color:#ffffff;width:100%;"><tbody><tr><td style=3D"direction:ltr;fo=
+nt-size:0px;padding:4px 8px 4px 8px;text-align:left;"><!--[if mso | IE]><ta=
+ble role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">=
+<![endif]-->    <!--[if mso | IE]><tr><td align=3D"left" class=3D"sonar-cat=
+egory-row-hve-outlook sonar-category-row-hve-v1-outlook" width=3D"600px" ><=
+table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" cla=
+ss=3D"rio-card-outlook" role=3D"presentation" style=3D"width:584px;" width=
+=3D"584" bgcolor=3D"#ffffff" ><tr><td style=3D"line-height:0px;font-size:0p=
+x;mso-line-height-rule:exactly;"><![endif]--><div class=3D"rio-card" style=
+=3D"background:#ffffff;background-color:#ffffff;margin:0px auto;border-radi=
+us:4px;max-width:584px;"><table align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"background:#ffffff;=
+background-color:#ffffff;width:100%;border-radius:4px;"><tbody><tr><td styl=
+e=3D"direction:ltr;font-size:0px;padding:4px 8px 4px 8px;text-align:left;">=
+<!--[if mso | IE]><table role=3D"presentation" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0"><tr><td align=3D"left" class=3D"" width=3D"584px" ><![=
+endif]-->  <table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=
+=3D"0" style=3D"color:#000000;font-family:Ember,'Amazon Ember',Arial,sans-s=
+erif;font-size:15px;line-height:22px;table-layout:auto;width:100%;border:no=
+ne;"><tr><td width=3D"65%"><div style=3D"font-family:Ember,'Amazon Ember',A=
+rial,sans-serif;font-size:15px;line-height:1;text-align:left;color:#000000;=
+"><h2 style=3D"margin:0;padding:0;font-family:Ember,'Amazon Ember',Arial,sa=
+ns-serif;font-weight:700;font-size:18px;line-height:22px;color:#0F1111;" cl=
+ass=3D"rio-header rio-header-32">Es gibt noch viel mehr...</h2></div></td><=
+/tr></table><div style=3D"height:8px;line-height:8px;">&#8202;</div><!--[if=
+ mso | IE]></td></tr><tr><td align=3D"left" class=3D"" width=3D"584px" ><ta=
+ble align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=
+=3D"" role=3D"presentation" style=3D"width:568px;" width=3D"568" ><tr><td s=
+tyle=3D"line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![end=
+if]--><div style=3D"margin:0px auto;max-width:568px;"><table align=3D"cente=
+r" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" s=
+tyle=3D"width:100%;"><tbody><tr><td style=3D"direction:ltr;font-size:0px;pa=
+dding:0;text-align:left;"><!--[if mso | IE]><table role=3D"presentation" bo=
+rder=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><td align=3D"left" class=
+=3D"" style=3D"width:568px;" ><![endif]--><div class=3D"mj-column-per-100 m=
+j-outlook-group-fix" style=3D"font-size:0;line-height:0;text-align:left;dis=
+play:inline-block;width:100%;direction:ltr;"><!--[if mso | IE]><table borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" ><tr><![e=
+ndif]--> <!--[if mso | IE]><td style=3D"align:left;vertical-align:middle;wi=
+dth:181px;" ><![endif]--><div class=3D"mj-column-per-32 mj-outlook-group-fi=
+x" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:middle;width:32%;"><table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><td style=
+=3D"vertical-align:middle;padding:0;"><table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><td alig=
+n=3D"left" style=3D"font-size:0px;padding:0;word-break:break-word;">  <!--[=
+if mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" class=3D"" role=3D"presentation" style=3D"width:181.76px;" width=
+=3D"181" ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-height-ru=
+le:exactly;"><![endif]--><div style=3D"margin:0px auto;max-width:181.76px;"=
+><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" style=3D"width:100%;"><tbody><tr><td style=3D"directio=
+n:ltr;font-size:0px;padding:0;text-align:left;"><!--[if mso | IE]><table ro=
+le=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><t=
+d align=3D"left" class=3D"" style=3D"vertical-align:top;width:181px;" ><![e=
+ndif]--><div class=3D"mj-column-per-100 mj-outlook-group-fix" style=3D"font=
+-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align=
+:top;width:100%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" width=3D"100%"><tbody><tr><td style=3D"vertical-align:=
+top;padding:0;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" width=3D"100%"><tbody><tr><td align=3D"center" style=3D"=
+font-size:0px;padding:0;word-break:break-word;"><table border=3D"0" cellpad=
+ding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse=
+:collapse;border-spacing:0px;"><tbody><tr><td style=3D"width:181px;"><a hre=
+f=3D"https://www.amazon.de/gp/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=
+=3Durn:rtn:msg:20251113100831875969124a2e40a48ba873b226e0p0eu&R=3D7AA5WBZG9=
+YJK&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fb%3Fnode%3D28972053031%26ref_%3=
+Dpe_200942531_1440959621_CRH0900IMG_CRH99&H=3DKUBCKCAB7IJG4ND9CA0BUEFXAY0A&=
+ref_=3Dpe_200942531_1440959621_CRH0900IMG_CRH99" target=3D"_blank"><img alt=
+=3D"Angebote von Amazon Marken" src=3D"https://m.media-amazon.com/images/G/=
+02/EU-Deals-Team/2025/BFW25/OB/Email/BannerC_AmazonPrivateBrands_552x636.pn=
+g" style=3D"border:0;border-radius:8px;display:block;outline:none;text-deco=
+ration:none;height:auto;width:100%;font-size:15px;" width=3D"181" height=3D=
+"auto"></a></td></tr></tbody></table></td></tr></tbody></table></td></tr></=
+tbody></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></=
+tr></tbody></table></div><!--[if mso | IE]></td></tr></table><![endif]--> <=
+/td></tr></tbody></table></td></tr></tbody></table></div><!--[if mso | IE]>=
+</td><td style=3D"align:left;vertical-align:top;width:11px;" ><![endif]--><=
+div class=3D"mj-column-per-2 mj-outlook-group-fix" style=3D"font-size:0px;t=
+ext-align:left;direction:ltr;display:inline-block;vertical-align:top;width:=
+2%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presen=
+tation" width=3D"100%"><tbody><tr><td style=3D"vertical-align:top;padding:0=
+;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presenta=
+tion" width=3D"100%"><tbody></tbody></table></td></tr></tbody></table></div=
+><!--[if mso | IE]></td><![endif]-->  <!--[if mso | IE]><td style=3D"align:=
+left;vertical-align:middle;width:181px;" ><![endif]--><div class=3D"mj-colu=
+mn-per-32 mj-outlook-group-fix" style=3D"font-size:0px;text-align:left;dire=
+ction:ltr;display:inline-block;vertical-align:middle;width:32%;"><table bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=
+=3D"100%"><tbody><tr><td style=3D"vertical-align:middle;padding:0;"><table =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" widt=
+h=3D"100%"><tbody><tr><td align=3D"left" style=3D"font-size:0px;padding:0;w=
+ord-break:break-word;">  <!--[if mso | IE]><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation"=
+ style=3D"width:181.76px;" width=3D"181" ><tr><td style=3D"line-height:0px;=
+font-size:0px;mso-line-height-rule:exactly;"><![endif]--><div style=3D"marg=
+in:0px auto;max-width:181.76px;"><table align=3D"center" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width:100%;">=
+<tbody><tr><td style=3D"direction:ltr;font-size:0px;padding:0;text-align:le=
+ft;"><!--[if mso | IE]><table role=3D"presentation" border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0"><tr><td align=3D"left" class=3D"" style=3D"vertic=
+al-align:top;width:181px;" ><![endif]--><div class=3D"mj-column-per-100 mj-=
+outlook-group-fix" style=3D"font-size:0px;text-align:left;direction:ltr;dis=
+play:inline-block;vertical-align:top;width:100%;"><table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody>=
+<tr><td style=3D"vertical-align:top;padding:0;"><table border=3D"0" cellpad=
+ding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><t=
+r><td align=3D"center" style=3D"font-size:0px;padding:0;word-break:break-wo=
+rd;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presen=
+tation" style=3D"border-collapse:collapse;border-spacing:0px;"><tbody><tr><=
+td style=3D"width:181px;"><a href=3D"https://www.amazon.de/gp/r.html?C=3D2I=
+76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:20251113100831875969124a2e40a=
+48ba873b226e0p0eu&R=3D1PV0HEPYQLZZ0&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2=
+Fb%2F%3Fnode%3D211810750031%26ref_%3Dpe_200942531_1440959621_CRH0901IMG_CRH=
+99&H=3DIZUEUROAGPSTEAU1JVEGRM0JXCAA&ref_=3Dpe_200942531_1440959621_CRH0901I=
+MG_CRH99" target=3D"_blank"><img alt=3D"Erhalte Angebote und Bestellinfos a=
+uf WhatsApp" src=3D"https://m.media-amazon.com/images/G/02/whatsapp/logo/Ba=
+nnerC_WhatsApp_552x636.png" style=3D"border:0;border-radius:8px;display:blo=
+ck;outline:none;text-decoration:none;height:auto;width:100%;font-size:15px;=
+" width=3D"181" height=3D"auto"></a></td></tr></tbody></table></td></tr></t=
+body></table></td></tr></tbody></table></div><!--[if mso | IE]></td></tr></=
+table><![endif]--></td></tr></tbody></table></div><!--[if mso | IE]></td></=
+tr></table><![endif]--> </td></tr></tbody></table></td></tr></tbody></table=
+></div><!--[if mso | IE]></td><![endif]-->  <!--[if mso | IE]><td style=3D"=
+align:left;vertical-align:top;width:11px;" ><![endif]--><div class=3D"mj-co=
+lumn-per-2 mj-outlook-group-fix" style=3D"font-size:0px;text-align:left;dir=
+ection:ltr;display:inline-block;vertical-align:top;width:2%;"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"1=
+00%"><tbody><tr><td style=3D"vertical-align:top;padding:0;"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"1=
+00%"><tbody></tbody></table></td></tr></tbody></table></div><!--[if mso | I=
+E]></td><td style=3D"align:left;vertical-align:middle;width:181px;" ><![end=
+if]--><div class=3D"mj-column-per-32 mj-outlook-group-fix" style=3D"font-si=
+ze:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:mi=
+ddle;width:32%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation" width=3D"100%"><tbody><tr><td style=3D"vertical-align:m=
+iddle;padding:0;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" width=3D"100%"><tbody><tr><td align=3D"left" style=3D"=
+font-size:0px;padding:0;word-break:break-word;">  <!--[if mso | IE]><table =
+align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"=
+" role=3D"presentation" style=3D"width:181.76px;" width=3D"181" ><tr><td st=
+yle=3D"line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endi=
+f]--><div style=3D"margin:0px auto;max-width:181.76px;"><table align=3D"cen=
+ter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation"=
+ style=3D"width:100%;"><tbody><tr><td style=3D"direction:ltr;font-size:0px;=
+padding:0;text-align:left;"><!--[if mso | IE]><table role=3D"presentation" =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><td align=3D"left" cla=
+ss=3D"" style=3D"vertical-align:top;width:181px;" ><![endif]--><div class=
+=3D"mj-column-per-100 mj-outlook-group-fix" style=3D"font-size:0px;text-ali=
+gn:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">=
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%"><tbody><tr><td style=3D"vertical-align:top;padding:0;"><t=
+able border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation"=
+ width=3D"100%"><tbody><tr><td align=3D"center" style=3D"font-size:0px;padd=
+ing:0;word-break:break-word;"><table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-s=
+pacing:0px;"><tbody><tr><td style=3D"width:181px;"><a href=3D"https://www.a=
+mazon.de/gp/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:2025=
+1113100831875969124a2e40a48ba873b226e0p0eu&R=3D2D2V5B8PMCBP2&T=3DC&U=3Dhttp=
+s%3A%2F%2Fwww.amazon.de%2Fb%3Fnode%3D22914177031%26ref_%3Dpe_200942531_1440=
+959621_CRH0902IMG_CRH99&H=3DV3UH8XFCENAGSSH3RVT9NTGZBFYA&ref_=3Dpe_20094253=
+1_1440959621_CRH0902IMG_CRH99" target=3D"_blank"><img alt=3D"Mode" src=3D"h=
+ttps://m.media-amazon.com/images/G/02/BFW25/BFW_25/FashionGeneric_552x636.p=
+ng" style=3D"border:0;border-radius:8px;display:block;outline:none;text-dec=
+oration:none;height:auto;width:100%;font-size:15px;" width=3D"181" height=
+=3D"auto"></a></td></tr></tbody></table></td></tr></tbody></table></td></tr=
+></tbody></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td=
+></tr></tbody></table></div><!--[if mso | IE]></td></tr></table><![endif]--=
+> </td></tr></tbody></table></td></tr></tbody></table></div><!--[if mso | I=
+E]></td><![endif]-->  <!--[if mso | IE]></tr></table><![endif]--></div><!--=
+[if mso | IE]></td></tr></table><![endif]--></td></tr></tbody></table></div=
+><!--[if mso | IE]></td></tr></table></td></tr><tr><td align=3D"left" class=
+=3D"" width=3D"584px" ><table align=3D"center" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"" role=3D"presentation" style=3D"width:568px;=
+" width=3D"568" ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-he=
+ight-rule:exactly;"><![endif]--><div style=3D"margin:0px auto;max-width:568=
+px;"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" role=3D"presentation" style=3D"width:100%;"><tbody><tr><td style=3D"dire=
+ction:ltr;font-size:0px;padding:0;padding-bottom:8px;padding-top:4px;text-a=
+lign:left;"><!--[if mso | IE]><table role=3D"presentation" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0"><tr><td align=3D"left" class=3D"" style=3D=
+"width:568px;" ><![endif]--><div class=3D"mj-column-per-100 mj-outlook-grou=
+p-fix" style=3D"font-size:0;line-height:0;text-align:left;display:inline-bl=
+ock;width:100%;direction:ltr;"><!--[if mso | IE]><table border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" role=3D"presentation" ><tr><![endif]--> <!--[=
+if mso | IE]><td style=3D"align:left;vertical-align:top;width:181px;" ><![e=
+ndif]--><div class=3D"mj-column-per-32 mj-outlook-group-fix" style=3D"font-=
+size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:=
+top;width:32%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" width=3D"100%"><tbody><tr><td style=3D"vertical-align:to=
+p;padding:0;padding-right:4px;padding-left:4px;"><table border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><=
+tr><td align=3D"left" style=3D"font-size:0px;padding:0;word-break:break-wor=
+d;"> <div style=3D"font-family:Ember,'Amazon Ember',Arial,sans-serif;font-s=
+ize:15px;font-weight:400;line-height:20px;text-align:left;color:#0F1111;"><=
+span class=3D"rio-text rio-text-158">Angebote von Amazon Marken</span></div=
+></td></tr></tbody></table></td></tr></tbody></table></div><!--[if mso | IE=
+]></td><td style=3D"align:left;vertical-align:top;width:11px;" ><![endif]--=
+><div class=3D"mj-column-per-2 mj-outlook-group-fix" style=3D"font-size:0px=
+;text-align:left;direction:ltr;display:inline-block;vertical-align:top;widt=
+h:2%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pres=
+entation" width=3D"100%"><tbody><tr><td style=3D"vertical-align:top;padding=
+:0;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presen=
+tation" width=3D"100%"><tbody></tbody></table></td></tr></tbody></table></d=
+iv><!--[if mso | IE]></td><![endif]-->  <!--[if mso | IE]><td style=3D"alig=
+n:left;vertical-align:top;width:181px;" ><![endif]--><div class=3D"mj-colum=
+n-per-32 mj-outlook-group-fix" style=3D"font-size:0px;text-align:left;direc=
+tion:ltr;display:inline-block;vertical-align:top;width:32%;"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"1=
+00%"><tbody><tr><td style=3D"vertical-align:top;padding:0;padding-right:4px=
+;padding-left:4px;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ role=3D"presentation" width=3D"100%"><tbody><tr><td align=3D"left" style=
+=3D"font-size:0px;padding:0;word-break:break-word;"> <div style=3D"font-fam=
+ily:Ember,'Amazon Ember',Arial,sans-serif;font-size:15px;font-weight:400;li=
+ne-height:20px;text-align:left;color:#0F1111;"><span class=3D"rio-text rio-=
+text-160">Erhalte Angebote und Bestellinfos auf WhatsApp</span></div></td><=
+/tr></tbody></table></td></tr></tbody></table></div><!--[if mso | IE]></td>=
+<![endif]-->  <!--[if mso | IE]><td style=3D"align:left;vertical-align:top;=
+width:11px;" ><![endif]--><div class=3D"mj-column-per-2 mj-outlook-group-fi=
+x" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:2%;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><td style=3D"v=
+ertical-align:top;padding:0;"><table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" role=3D"presentation" width=3D"100%"><tbody></tbody></table></td=
+></tr></tbody></table></div><!--[if mso | IE]></td><td style=3D"align:left;=
+vertical-align:top;width:181px;" ><![endif]--><div class=3D"mj-column-per-3=
+2 mj-outlook-group-fix" style=3D"font-size:0px;text-align:left;direction:lt=
+r;display:inline-block;vertical-align:top;width:32%;"><table border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tb=
+ody><tr><td style=3D"vertical-align:top;padding:0;padding-right:4px;padding=
+-left:4px;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D=
+"presentation" width=3D"100%"><tbody><tr><td align=3D"left" style=3D"font-s=
+ize:0px;padding:0;word-break:break-word;"> <div style=3D"font-family:Ember,=
+'Amazon Ember',Arial,sans-serif;font-size:15px;font-weight:400;line-height:=
+20px;text-align:left;color:#0F1111;"><span class=3D"rio-text rio-text-159">=
+Mode-Angebote</span></div></td></tr></tbody></table></td></tr></tbody></tab=
+le></div><!--[if mso | IE]></td><![endif]-->  <!--[if mso | IE]></tr></tabl=
+e><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></=
+tr></tbody></table></div><!--[if mso | IE]></td></tr></table></td></tr></ta=
+ble><![endif]--></td></tr></tbody></table></div><!--[if mso | IE]></td></tr=
+></table></td></tr><![endif]--> <!--[if mso | IE]></table><![endif]--></td>=
+</tr></tbody></table></div><!--[if mso | IE]></td></tr></table><![endif]-->=
+<!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" class=3D"rootContent-outlook" role=3D"presentation" style=
+=3D"width:600px;" width=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"line-=
+height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]--><div cl=
+ass=3D"rootContent" style=3D"background:#ffffff;background-color:#ffffff;ma=
+rgin:0px auto;max-width:600px;"><table align=3D"center" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"background:#ff=
+ffff;background-color:#ffffff;width:100%;"><tbody><tr><td style=3D"directio=
+n:ltr;font-size:0px;padding:4px 0px 0px 0px;text-align:left;"><!--[if mso |=
+ IE]><table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0"><![endif]--> <!--[if mso | IE]><tr><td align=3D"left" class=3D"sona=
+r-footer-outlook sonar-footer-v1-outlook" width=3D"600px" ><![endif]--><sty=
+le type=3D"text/css">.footer-card li,.footer-card p{color:#494d4d}.footer-c=
+ard p{margin-top:20px}.footer-card a{color:#007185!important;text-decoratio=
+n:none!important}@media (prefers-color-scheme:dark){.footer-card{background=
+-color:#303333!important}.footer-card a{color:#6ed6e6!important}.footer-car=
+d li,.footer-card p,.footer-text{color:#c8cccc!important}.lightFooterImg{di=
+splay:none!important}.darkFooterImg{display:block!important}}[data-ogsb] .f=
+ooter-card{background-color:#303333!important}[data-ogsc] .footer-card a{co=
+lor:#6ed6e6!important}[data-ogsc] .footer-card li,[data-ogsc] .footer-card =
+p,[data-ogsc] .footer-text{color:#c8cccc!important}[data-ogsc] .lightFooter=
+Img{display:none!important}[data-ogsc] .darkFooterImg{display:block!importa=
+nt}</style><table class=3D"footer-card" data-sonar-role=3D"footer" width=3D=
+"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentatio=
+n" style=3D"background-color:#F0F2F2;width:100%;"><tr><td width=3D"100%" al=
+ign=3D"left" style=3D"width:100%;padding-bottom:4px;text-align:left"><table=
+ width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"pr=
+esentation" style=3D"width:100%;"><tr><td class=3D"footer-text" style=3D"wi=
+dth:100%;padding:0 16px 16px 16px;font-family:Ember,'Amazon Ember',Arial,sa=
+ns-serif;font-size:14px;line-height:20px;color:#494D4D;"><div style=3D"marg=
+in-top:16px;"><a href=3D"https://www.amazon.de/gp/r.html?C=3D2I76WMTZBW2IS&=
+K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:20251113100831875969124a2e40a48ba873b226e=
+0p0eu&R=3D2KRVWEVI7ABH0&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fcpc%2F=
+homepage%3Fref_%3Dpe_200942531_1440959621_LF1001LNK_LF99_pe_ob_ftr_comm_prf=
+s&H=3DPKIHMUK0AXYDQG1EX1DYL1A6IGIA&ref_=3Dpe_200942531_1440959621_LF1001LNK=
+_LF99_pe_ob_ftr_comm_prfs" target=3D"_blank" style=3D"color:#007185;text-de=
+coration:none;">Aktualisiere deine Einstellungen </a>&nbsp;&nbsp;|&nbsp;&nb=
+sp;<a href=3D"https://www.amazon.de/gp/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQ=
+TC33SP&M=3Durn:rtn:msg:20251113100831875969124a2e40a48ba873b226e0p0eu&R=3D1=
+NYWCL4UWZQAT&T=3DX&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fgss%2Fo%2F1wFPzlf=
+clzCZ8aMVKhfmHTy97IWJ-1PaOKELh7DsVlkoAlmBqHuv3qf1IbySRW8-Q%3Fref_%3DLF1002L=
+NK_LF99&H=3DOKTZZYSD01JGBI6MDQIWSI5NQNIA" target=3D"_blank" style=3D"color:=
+#007185;text-decoration:none;"> Abmelden</a></div><div style=3D"margin-top:=
+20px;">Amazon.de ist ein Handelsname f=C3=BCr Amazon EU Sarl, f=C3=BCr Amaz=
+on Europe Core Sarl und f=C3=BCr Amazon Media EU Sarl, die alle ihren einge=
+tragenen Sitz unter 38 avenue John F. Kennedy, L-1855 Luxemburg haben und f=
+=C3=BCr die Amazon Digital Germany GmbH, mit eingetragenem Sitz in der Doma=
+gkstr. 28, 80807 M=C3=BCnchen, Deutschland. =C2=A92025 Amazon.com, Inc. ode=
+r verbundene Unternehmen. Amazon sowie alle zugeh=C3=B6rigen Marken sind Ma=
+rken der Amazon.com, Inc. oder deren verbundenen Unternehmen.<br>Es k=C3=B6=
+nnen Versandkosten anfallen. F=C3=BCr Ihren Kauf gilt der Preis und die Ver=
+f=C3=BCgbarkeit, die zum Zeitpunkt des Kaufs auf amazon.de angezeigt werden=
+.</div> <div style=3D"margin-top:20px;">*Unter www.amazon.de/amazonprime ka=
+nnst Du =C3=BCberpr=C3=BCfen, ob Du f=C3=BCr den kostenlosen Prime-Gratisze=
+itraum berechtigt bist. Mit deiner Anmeldung best=C3=A4tigst Du, dass Du di=
+e Allgemeinen Gesch=C3=A4ftsbedingungen von Amazon Prime gelesen hast und i=
+hnen zustimmst, und erm=C3=A4chtigst uns, deine Kreditkarte oder eine ander=
+e verf=C3=BCgbare Kreditkarte nach Ablauf deines 30-t=C3=A4gigen kostenlose=
+n Gratiszeitraumes zu belasten.</div><div style=3D"margin-top:20px;"><a hre=
+f=3D"https://www.amazon.de/gp/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=
+=3Durn:rtn:msg:20251113100831875969124a2e40a48ba873b226e0p0eu&R=3D14WTNXMT1=
+MWX0&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fhelp%2Fcustomer%2Fdisplay=
+.html%3FnodeId%3D201909010%26ref_%3Dpe_200942531_1440959621_LF1003LNK_LF99&=
+H=3DKELLTIJYHD5FHYTDUX7HA9FPMJMA&ref_=3Dpe_200942531_1440959621_LF1003LNK_L=
+F99" target=3D"_blank" style=3D"color:#007185;text-decoration:none;">Datens=
+chutzerkl=C3=A4rung</a></div></td></tr></table><img src=3D"https://m.media-=
+amazon.com/images/G/01/outbound/OutboundTemplates/Smile_Logo_Light._BG240,2=
+42,242_.png" alt=3D"Amazon.de" height=3D"43" width=3D"86" align=3D"left" cl=
+ass=3D"lightFooterImg" style=3D"display:block;"> <!--[if !mso]><! --><img s=
+rc=3D"https://m.media-amazon.com/images/G/01/outbound/OutboundTemplates/Smi=
+le_Logo_Dark.png" alt=3D"Amazon.de" height=3D"43" width=3D"86" align=3D"lef=
+t" class=3D"darkFooterImg" style=3D"display:none;"><!--<![endif]--></td></t=
+r></table><!--[if mso | IE]></td></tr><![endif]--> <!--[if mso | IE]></tabl=
+e><![endif]--></td></tr></tbody></table></div><!--[if mso | IE]></td></tr><=
+/table><![endif]--></div><img width=3D"1" height=3D"1" src=3D"https://www.a=
+mazon.de/gp/r.html?C=3D2I76WMTZBW2IS&K=3D1R5Y1FQTC33SP&M=3Durn:rtn:msg:2025=
+1113100831875969124a2e40a48ba873b226e0p0eu&R=3DEZW0F0ADTL3S&T=3DE&U=3Dhttps=
+%3A%2F%2Fimages-eu.ssl-images-amazon.com%2Fimages%2FG%2F01%2Fnav%2Ftransp.g=
+if&H=3DFVKFWZQDFP2FYLFA809CZJQYMPKA&ref_=3Dpe_200942531_1440959621_open" al=
+t=3D"" /></body></html>
+------=_Part_208322_1411105874.1763028512417--
