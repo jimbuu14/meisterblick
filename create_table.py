@@ -13,6 +13,7 @@ def get_db_connection():
     return conn, cur
 
 
+
 def close_db_connection(conn, cur):
     cur.close()
     conn.close()
